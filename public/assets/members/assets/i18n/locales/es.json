@@ -1,0 +1,978 @@
+{
+  "navbar": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "research": "Investigación",
+    "projects": "Proyectos",
+    "team": "Equipo",
+    "contact": "Contacto",
+    "languagePt": "PT",
+    "languageEn": "EN",
+    "languageEs": "ES",
+    "themeLabel": "Cambiar tema",
+    "restrictArea": "Área Restringida"
+  },
+  "bannerHome": {
+    "mainTitle": "CESS",
+    "eyebrown": "Centro de Estudios para Sistemas Sostenibles",
+    "mainSubtitle": "Desenvolvemos estudios y soluciones tecnológicas que promueven impacto positivo en el medio ambiente y en la sociedad.",
+    "ctaAbout": "Conozca el CESS",
+    "ctaResearch": "Áreas de investigación ❯"
+  },
+  "bannerAbout": {
+    "title": "ACERCA DE",
+    "subtitle": "Conozca o Centro de Estudios para Sistemas Sostenibles y su compromiso con investigación y sostenibilidad.",
+    "ctaHistory": "Conozca nuestra historia",
+    "ctaPillars": "Nuestros pilares ❯"
+  },
+  "bannerProjects": {
+    "title": "PROYECTOS",
+    "subtitle": "Conozca os proyectos del CESS y as iniciativas que promueven innovación, investigación aplicada y sostenibilidad.",
+    "mainText": "Desenvolvemos proyectos que conectam ciência, tecnología y impacto positivo para enfrentar desafíos reales."
+  },
+  "bannerResearch": {
+    "title": "INVESTIGACIÓN",
+    "subtitle": "Conozca as áreas de investigación del CESS y os estudios que impulsan innovación y sostenibilidad.",
+    "mainText": "Aplicamos ciência y tecnología para compreender desafíos complejos y desarrollar soluciones sostenibles."
+  },
+  "bannerTeam": {
+    "title": "EQUIPO",
+    "subtitle": "Conozca o time del CESS, que actúa en la desarrollo de soluciones para desafíos contemporâneos.",
+    "mainText": "Nosso time integra diferentes áreas del conocimiento para promover investigación, innovación y sostenibilidad de forma colaborativa."
+  },
+  "info": {
+    "uFF": "Universidad Federal Fluminense",
+    "school": "Departamento de Ingeniería de Producción",
+    "location": "Av. Desembargador Ellis Hermydio Figueira, nº 783, Aterrado, Volta Redonda-RJ",
+    "website": "www.cess.uff.br"
+  },
+  "home": {
+    "aboutTitle": "Acerca del CESS",
+    "aboutText": "El Centro de Estudios para Sistemas Sostenibles (CESS) desarrolla investigaciones aplicadas y soluciones inovadoras orientadas a a sostenibilidad de sistemas marítimos, industriais y ambientales. Atuando de forma interdisciplinaria, o CESS conecta conocimiento científico, tecnología y parceria con instituciones y empresas para generar impacto positivo, promover a innovación y contribuir para el desarrollo sostenible de la sociedad.",
+    "learnMore": "Más información ❯",
+    "aboutCards": {
+      "appliedResearchTitle": "Investigación aplicada",
+      "appliedResearchText": "Soluciones baseadas em evidências para desafíos reales.",
+      "sustainabilityTitle": "Sostenibilidad Integrada",
+      "sustainabilityText": "Integramos dimensões econômicas, ambientales y sociales em tudo lo que fazemos.",
+      "teamTitle": "Equipo multidisciplinario",
+      "teamText": "Profesionales de distintas áreas trabajando de forma colaborativa.",
+      "historyTitle": "En actividad desde 2016",
+      "historyText": "10 anos de atuacción em investigación y innovación con impacto positivo."
+    },
+    "researchTitle": "Áreas de investigación",
+    "researchText": "El CESS tiene atuado en el desenvolvimento de investigación aplicada y desarrollo tecnológico, con atuacción de equipos multidisciplinares donde varias áreas del conocimiento se integram para latingir un objetivo comum para creación de una nueva solución o nuevas descobertas en la fronteira del conocimiento.",
+    "projectsTitle": "Proyectos",
+    "projectsText": "El CESS tiene atuado en el desenvolvimento de proyectos de investigación, innovación y extensão, reuniendo equipos multidisciplinares para laplicar conocimiento científico y tecnológico en la resolución de desafíos reales. Essa integración de diferentes áreas del conocimiento permite a creación de soluciones inovadoras con beneficios para la sociedad y o medio ambiente.",
+    "partnersTitle": "Nuestros socios",
+    "partnersText": "El CESS mantiene una sólida rede de socios formada por instituciones de ensino y investigación, empresas, organismos públicos y organizacciones de la sociedad civil. Essas colaboracciones son esenciales para el desenvolvimento de proyectos inovadores, a producción de conocimiento científico y a búsqueda por soluciones sostenibles para els desafíos ambientales y marítimos. Por meio de la união de diferentes competências y experiencias, fortalecemos nuestro compromiso con a excelencia, a innovación y o impacto positivo en la sociedad.",
+    "teamTitleSection": "Nuestro equipo",
+    "teamTextSection": "El CESS cuenta con un time multidisciplinar compuesto por investigacióndores, especialistas y estudiantes que atuam de forma colaborativa en el desenvolvimento de investigacións y proyectos inovadores. La integración de diferentes áreas del conocimiento permite a desarrollo de soluciones sostenibles y de impacto positivo para la sociedad.",
+    "contactSectionTitle": "Transformando investigación em soluciones sostenibles",
+    "contactSectionText": "Conozca nuestros proyectos y descubra como pueden colaborar em iniciativas de investigación, desarrollo tecnológico y innovación. Para más información, entre em contato.",
+    "contactButton": "Contactar",
+    "workWithUsButton": "Trabaje con nosotros"
+  },
+  "aboutPage": {
+    "title": "El CESS",
+    "description1": "El <bold>Centro de Estudios para Sistemas Sostenibles – CESS/UFF</bold> tiene como objetivo desarrollar estudios, <bold>proyectos de investigación y desarrollo tecnológico</bold> sobre sistemas orientados a la <bold>sostenibilidad</bold> en lo que respecta a los aspectos económicos, ambientales y sociales.",
+    "description2": "Nuestro OBJETIVO es <bold>identificar oportunidades</bold> en diversas áreas del saber y de las actividades económicas con enfoque en garantizar que los recursos disponibles hoy sean también utilizados por las <bold>generaciones futuras</bold>, así como para la <bold>generación de valor para la sociedad</bold>.",
+    "description3": "Para alcanzar el <bold>progreso hacia la sostenibilidad</bold> es necesario el mantenimiento y mejora de los sistemas que atienden a los seres humanos, así como el <bold>bienestar de los ecosistemas</bold> involucrados en las diversas actividades <bold>ECONÓMICAS, SOCIALES y AMBIENTALES</bold>.",
+    "cultureTitle": "Misión",
+    "visionTitle": "Visión",
+    "valuesTitle": "Valores",
+    "cultureMissionText": "Desarrollar investigación y soluciones inovadoras que promovam a sostenibilidad de los sistemas marítimos y ambientales, constribuindo para el bienestar de la sociedad y de las futuras geracciones.",
+    "cultureVisionText": "Ser referência nacional y internacional em investigación aplicada y innovación para la sostenibilidad de ambientes marinhos y costeiros.",
+    "cultureValuesText": [
+      "Confianza;",
+      "Integridad;",
+      "Resultados;",
+      "Ética;",
+      "Respeto;",
+      "Excelencia;",
+      "Colaboración."
+    ],
+    "trajectoryTitle": "Nuestra trayectoria",
+    "trajectoryText": "Desde su creación, o CESS viene consolidando su atuacción como un centro de investigación aplicada y innovación, reuniendo especialistas de diferentes áreas para desarrollar soluciones orientadas à sostenibilidad, logística, ingeniería y medio ambiente. La lo largo de su trajetória, o centro tiene fortalecido alianzas con universidades, empresas y instituciones, contribuyendo para la generación de conocimiento, formación de profesionales y desenvolvimento de tecnologías con impacto positivo para la sociedad.",
+    "trajectoryItems": {
+      "createdIn": "Creado en 2016",
+      "createdInText": "El CESS fue fundado como centro de investigación aplicada y innovación de la Universidade Federal Fluminense.",
+      "multidisciplinaryTeam": "Equipo multidisciplinario",
+      "multidisciplinaryTeamText": "Reúne especialistas de ingeniería, tecnología, sostenibilidad y áreas relacionadas.",
+      "appliedResearch": "Investigación aplicada",
+      "appliedResearchText": "Foco em soluciones práticas para desafíos reales de sostenibilidad y innovación.",
+      "institutionalPartnerships": "Alianzas institucionales",
+      "institutionalPartnershipsText": "Colaboración con universidades, empresas y organismos públicos en tode Brasil."
+    },
+    "pillarsTitle": "Nuestros pilares",
+    "pillarsText": "Los pilares del CESS reflejan o compromiso con a excelencia em investigación, innovación tecnológica y sostenibilidad. Nossas acciones son orientadas por la integración entre conocimiento científico, desenvolvimento de soluciones aplicadas y formación de profesionales calificados, promoviendo impactos positivos para la industria, o medio ambiente y a sociedad. Por meio de la colaboración multidisciplinar y de la búsqueda contínua por innovación, transformamos desafíos complejos em oportunidades para un futuro más sostenible.",
+    "coordinatorTitle": "Coordinación",
+    "coordinatorText": "Los coordenadores del CESS lideran as actividades de investigación, innovación y desarrollo tecnológico, promoviendo a integración entre diferentes áreas del conocimiento y fortaleciendo a atuacción del centro em proyectos de relevância científica, ambiental y social.",
+    "researchAppliedTitle": "Investigación aplicada",
+    "researchAppliedText": "Soluciones baseadas em evidências para desafíos reales.",
+    "sustainabilityTitle": "Sostenibilidad",
+    "sustainabilityText": "Promovemos o uso responsable de recursos y a preservación de los ecosistemas para el futuro.",
+    "innovationTitle": "Innovación",
+    "innovationText": "Desenvolvemos soluciones criativas y tecnológicas para transformar ideias em resultados.",
+    "socialImpactTitle": "Impacto social",
+    "socialImpactText": "Geramos valor para la sociedad mediante de proyectos con relevância y responsabilidad."
+  },
+  "projectsPage": {
+    "title": "Nuestros proyectos",
+    "projectLabel": "Proyecto",
+    "yearLabel": "Año",
+    "partnersLabel": "Socios",
+    "searchPlaceholder": "Buscar proyectos...",
+    "searchButton": "Buscar",
+    "clearButton": "Limpiar",
+    "allButton": "Todos",
+    "moreButton": "Ver más",
+    "noResults": "Nenhum proyecto con as características solicitadas fue encontrado.",
+    "detailsButton": "Ver detalles ❯"
+  },
+  "projects": {
+    "sectionTitle": "Proyectos",
+    "sectionText": "El CESS tiene atuado en el desenvolvimento de proyectos de investigación, innovación y extensão, reuniendo equipos multidisciplinares para laplicar conocimiento científico y tecnológico en la resolución de desafíos reales. Essa integración de diferentes áreas del conocimiento permite a creación de soluciones inovadoras con beneficios para la sociedad y o medio ambiente.",
+    "detailsButton": "Ver detalles ❯",
+    "items": {
+      "PROJECT1": {
+        "title": "Evaluación de las potencialidades del Espírito Santo para lapoyo al desmantelamiento offshore y a reciclagem sostenible de plataformas y estruturas marítimas",
+        "description": " Analisar y evaluar as potencialidades, limitaciones y oportunidades del Estado del Espírito Santo para suportar as actividades de desmantelamiento offshore y reciclagem de plataformas, buques y estruturas associadas, con el fin de subsidiar a FINDES en la formulacción de estratégias industriais, institucionais y de fomento alineadas a las demandas del mercado de energia y marítimo, a las mejores prácticas internacionais y a los princípios de la sostenibilidad.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2026",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      },
+      "PROJECT2": {
+        "title": "Estratégia Integrada de Logística Reversa y Destinacción Sustentável para el Desmantelamiento de Ativos BECCS",
+        "description": "Desarrollar un estudio técnico-comercial para la destino final sostenible de los materiales procedentes del desmantelamiento del poço y de la planta de BECCS, con foco en la cadena logística inversa, reaproveitamento de materiales y uso de tecnología RFID para lapoyo al inventário y à rastreabilidade de los ativos.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2026",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      },
+      "PROJECT3": {
+        "title": "SGIMP",
+        "description": "Uma plataforma desenvolvida para integrar y otimizar a gestión de materiales, ativos y procesos operacionais. Utilizando tecnología RFID, estrutura hierárquica y controles inteligentes, o sistema garantiza visibilidade, rastreabilidade y conformidade en tiempo real.",
+        "category": "Logística y transporte",
+        "status": "En curso",
+        "year": "2026",
+        "overview": "reducir el texto",
+        "objective": "Consolidar una ferramenta digital integradora para evaluación del ciclo de vida de ativos, basada en la uso de tecnologías RFID em ambiente Web capaz de estruturar, rastrear y atualizar o Inventário de Materiales, bien como integrar información de mantenimiento, acesso de pessoas, documentacción y logística.",
+        "methodology": "Diagnóstico Técnico Desenvolvimento y Integración de módulo IoT Implementación Piloto Evaluación de Resultados",
+        "results": "Automatizacción del processo de Inventário de Materiales y Procesos de Inspeção y Mantenimiento con aumento de la confiabilidade de las información, reducción de incertezas y rastreabilidade contínua de los materiales al longo de todo o ciclo de vida del ativo."
+      },
+      "PROJECT4": {
+        "title": "SUPORTE TÉCNICO E CIENTÍFICO PARA La SELEÇÃO DE INSTALAÇÕES DE RECICLAGEM EM APOIO AO DESCOMISSIONAMENTO DA PLATAFORMA P-65 PARA La TRIDENT ENERGY",
+        "description": "Desarrollar y implementar una solución integrada de apoyo técnico y científico al planificación, apoyo técnico y seguimiento operacional para el desmantelamiento de la plataforma P-65, asegurando a correcta seleção de proveedores, o cumplimiento de los requisitos legales, ambientales y de ingeniería, suportando tecnicamente a execução segura y eficiente de las etapas de reciclagem del ativo.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2026",
+        "overview": "reducir el texto",
+        "objective": "Consolidar una ferramenta digital integradora para evaluación del ciclo de vida de ativos, basada en la uso de tecnologías RFID em ambiente Web capaz de estruturar, rastrear y atualizar o Inventário de Materiales, bien como integrar información de mantenimiento, acesso de pessoas, documentacción y logística.",
+        "methodology": "Diagnóstico Técnico Desenvolvimento y Integración de módulo IoT Implementación Piloto Evaluación de Resultados",
+        "results": "Automatizacción del processo de Inventário de Materiales y Procesos de Inspeção y Mantenimiento con aumento de la confiabilidade de las información, reducción de incertezas y rastreabilidade contínua de los materiales al longo de todo o ciclo de vida del ativo."
+      },
+      "PROJECT5": {
+        "title": "Desenvolvimento de Ferramentas para Tele Operaciones Intrusivas em Dutos (especialmente dutos submarinos)",
+        "description": "Desenvolvimento de ferramentas específicas para el robô G.I.R.I.N.El., bien como implementar modificacciones y incrementos para recebimento de las ferramentas a serem desenvolvidas, que pueden actuar tanto en la inspeção, mantenimiento, reparo y recuperacción de dutos submarinos operacionais, além de operaciones de desmantelamiento de plataformas offshore.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2026",
+        "overview": "reducir el texto",
+        "objective": "Consolidar una ferramenta digital integradora para evaluación del ciclo de vida de ativos, basada en la uso de tecnologías RFID em ambiente Web capaz de estruturar, rastrear y atualizar o Inventário de Materiales, bien como integrar información de mantenimiento, acesso de pessoas, documentacción y logística.",
+        "methodology": "Diagnóstico Técnico Desenvolvimento y Integración de módulo IoT Implementación Piloto Evaluación de Resultados",
+        "results": "Automatizacción del processo de Inventário de Materiales y Procesos de Inspeção y Mantenimiento con aumento de la confiabilidade de las información, reducción de incertezas y rastreabilidade contínua de los materiales al longo de todo o ciclo de vida del ativo."
+      },
+      "PROJECT6": {
+        "title": "Proyecto de Investigación, Desenvolvimento y Innovación (PDI) em Desmantelamiento de Instalacciones, Reciclagem de Navios y Plataformas, Sostenibilidad Ambiental con Desenvolvimento y Aplicación de Tecnologias Avançadas de Suporte à Decisão",
+        "description": "Desarrollar metodologías, modelos computacionais, sistemas experimentais y estudios técnico-científicos avançados, promoviendo ganho acadêmico, formación de recursos humanos calificados y generación de conocimiento aplicável al sector produtivo.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2026",
+        "overview": "reducir el texto",
+        "objective": "Consolidar una ferramenta digital integradora para evaluación del ciclo de vida de ativos, basada en la uso de tecnologías RFID em ambiente Web capaz de estruturar, rastrear y atualizar o Inventário de Materiales, bien como integrar información de mantenimiento, acesso de pessoas, documentacción y logística.",
+        "methodology": "Diagnóstico Técnico Desenvolvimento y Integración de módulo IoT Implementación Piloto Evaluación de Resultados",
+        "results": "Automatizacción del processo de Inventário de Materiales y Procesos de Inspeção y Mantenimiento con aumento de la confiabilidade de las información, reducción de incertezas y rastreabilidade contínua de los materiales al longo de todo o ciclo de vida del ativo."
+      },
+      "PROJECT7": {
+        "title": "Estudio del Armazenamento al Encerramento: Perspectivas para el Desmantelamiento de Poço Estratigráfico en la Cadeia BECCS de la FS",
+        "description": "Desarrollar un plano de desmantelamiento de poços orientados al armazenamento geológico de CO#8322; en el contexto del proyecto BECCS de la FS, alinhada a las exigências de la ANP y a las mejores prácticas nacionais y internacionais, con atenção a las particularidades del subsolo, riesgos operacionais y agenda regulatoria brasileña.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2025",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      },
+      "PROJECT8": {
+        "title": "Estudio de la Infraestrutura Portuária para Reciclagem en el Contexto del Desmantelamiento Offshore em Sergipe",
+        "description": " Analisar a viabilidade de la infraestructura portuaria de Sergipe para latender a las demandas del desmantelamiento offshore, identificando capacidades locais, propondo adequacciones y capacitando gestores públicos.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2025",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      },
+      "PROJECT9": {
+        "title": "Processo para mitigacción de la absorção de humedad y reducción de la emisión eólica de mineral de hierro",
+        "description": "El objetivo geral del proyecto es evaluar y comparar o desempenho de diferentes polímeros hidrofóbicos em solventes orgânicos que pueden ser empregados para mitigacción de la emisión de mineral de hierro por los vagões de transporte con el objetivo de criar una capa protectora filme polimérico en la superficie del minério, utilizando a técnica de aerografia para su aplicación, y assim minimizar o ganho de humedad y inibir a emisión de material particulado. La eficiencia desta técnica será validada em túnel de viento y por el monitoramento de absorção de agua y vapor dagua por el método de comparacción por diferença de massa.",
+        "category": "Logística y transporte",
+        "status": "En curso",
+        "year": "2025",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      },
+      "PROJECT10": {
+        "title": "Suporte técnico paralaboracción del proyecto conceitual y plano estratégico para el estabelecimento de una instalacción de reciclagem de buques y plataformas en el Terminal de la Barra del Furado (RJ)",
+        "description": "Desarrollar o proyecto conceitual y proporcionar apoyo técnico para la implantacción de una instalacción de reciclagem de buques y plataformas en el TBF, considerando aspectos regulatorios, técnicos, ambientales, operacionais y estratégicos.",
+        "category": "Reducción de la humedad en mineral de hierro",
+        "status": "En curso",
+        "year": "2025",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      },
+      "PROJECT11": {
+        "title": "Método Lean Thinking para modelagem de limpeza y desmantelamiento de plataforma semissubmersível (SS)",
+        "description": "Desenvolvimento de un modelo estruturado para condução del processo de desmantelamiento para reciclagem sostenible de instalacciones de EP con el objetivo de otimizar as actividades del ponto de vista operacional, econômico, ambiental y social en Brasil, posible de ser avaliado y acompanhado por un proyecto piloto em un estaleiro o instalacción portuaria nacional, baseando-se en los princípios del Objetivos Desenvolvimento Sustentável (ODS).",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2024",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      },
+      "PROJECT12": {
+        "title": "Proyecto Conceitual para implantacción de Terminal Internacional de Passageiros en el Puerto de Belém con infraestructura de acesso aquaviário y de acostagem compatíveis con o porte y dimensões de los buques de cruzeirlo que atenderão o eviento COP-30",
+        "description": "El objetivo principal deste proyecto consiste en la investigación y desenvolvimento de alternativas deinfraestructura de acostagem y o conceito de un Terminal de Passageiros Internacional en el Puerto Organizado de Belém y análisis de la infraestructura para latracacción de un navio de cruzeiro en el Terminal de Outeiro para latendimento de las demandas COP 30, bien como o desenvolvimento de estudios associadospara suportar su implementación y posterior operación. Adicionalmente, este proyecto busca generar atransferência de conocimiento y capacitacción de la equipo del porto en el que tange a gestión y operaciónportuaria.",
+        "category": "Desmantelamiento offshore",
+        "status": "En curso",
+        "year": "2024",
+        "overview": "Texto explicativo del proyecto.",
+        "objective": "Objetivos del proyecto",
+        "methodology": "metodología del proceso",
+        "results": "resultados del proyecto"
+      }
+    }
+  },
+  "research": {
+    "title": "Áreas de investigación",
+    "text": "El CESS tiene atuado en el desenvolvimento de investigación aplicada y desarrollo tecnológico, con atuacción de equipos multidisciplinares donde varias áreas del conocimiento se integram para latingir un objetivo comum para creación de una nueva solución o nuevas descobertas en la fronteira del conocimiento.",
+    "ctaMore": "Conozca más ❯",
+    "items": {
+      "offshoreDecommissioning": {
+        "title": "Desmantelamiento offshore",
+        "description": "Estudios sobre a cadena logística del desmantelamiento offshore, incluyendo eliminación y tratamiento de NORM."
+      },
+      "shipRecycling": {
+        "title": "Reciclaje de buques y plataformas offshore",
+        "description": "Análisis de la logística inversa y de los procesos de reciclaje de embarcaciones, residuos y materiales recuperados."
+      },
+      "hazardousMaterialsAndNorm": {
+        "title": "Gestión de Materiales Peligrosos y NORM",
+        "description": "Desarrollo de soluciones para la identificación, caracterización, manipulación y eliminación segura de materiales peligrosos y materiales radiactivos de origen natural (NORM), reduciendo los riesgos ambientales y laborales."
+      },
+      "oreMoistureReduction": {
+        "title": "Reducción de la humedad en mineral de hierro",
+        "description": "Aplicación de técnicas para reducción y monitoramento de la humedad em minérios de ferro."
+      },
+      "digitalTechnologiesAndTraceability": {
+        "title": "Tecnologías Digitales y Trazabilidad",
+        "description": "Aplicación de tecnologías digitales para monitorear materiales, equipos y procesos durante todo su ciclo de vida, aumentando la transparencia, la seguridad y la eficiencia de las operaciones."
+      },
+      "sustainabilityAndCircularEconomy": {
+        "title": "Sostenibilidad y Economía Circular",
+        "description": "Desarrollo de estrategias para reducir los impactos ambientales, optimizar el uso de recursos y promover la reutilización, recuperación y reciclaje de materiales."
+      },
+      "roboticAutomationAndAutonomousSystems": {
+        "title": "Automatización Robótica y Sistemas Autónomos",
+        "description": "Desarrollo y aplicación de soluciones robóticas, automatizadas y autónomas para operaciones complejas, repetitivas o de alto riesgo, aumentando la seguridad, la precisión y la productividad."
+      },
+      "systemsEngineeringAndManagement": {
+        "title": "Ingeniería y Gestión de Sistemas",
+        "description": "Estudio y desarrollo de métodos para planificar, integrar y gestionar sistemas complejos durante todo su ciclo de vida, apoyando decisiones, reduciendo riesgos y mejorando el rendimiento operativo."
+      },
+      "biofoulingImpacts": {
+        "title": "Impactos de la bioincrustacción em estruturas marinhas",
+        "description": "Desenvolvimento de técnicas de limpeza y mitigacción ambiental aplicadas al desmantelamiento offshore. Aplicación de inteligência artificial y machine learning para identificación de biofouling."
+      },
+      "transportLogistics": {
+        "title": "Logística y transporte",
+        "description": "Estudios de modais marítimo, fluvial y terrestre con simulacción computacional y otimizacción operacional."
+      },
+      "portLogistics": {
+        "title": "Logística portuaria",
+        "description": "Desenvolvimento de modelos y sistemas para simulacción, gestión y controle de operaciones portuarias."
+      },
+      "humanitarianLogistics": {
+        "title": "Logística humanitaria",
+        "description": "Soluciones para resgate y resposta a desastres utilizando contêineres como estruturas temporárias y permanentes."
+      },
+      "transportEnvironmentalImpacts": {
+        "title": "Impactos ambientales decorrentes del transporte",
+        "description": "Investigacións sobre cold ironing, agua de lastre, residuos de embarcaciones y reducción de emisiones atmosféricas."
+      },
+      "HazardousMaterials": {
+        "title": "Materiales peligrosos",
+        "description": "Gestión de materiales procedentes de plataformas y buques, evaluación de datos de Inventários de Materiales Petigosos y reducción de la toxicidade de estos materiales por procesos de vitrificacción."
+      }
+    }
+  },
+  "researchPage": {
+    "quantitative": {
+      "areas": "Áreas estratégicas",
+      "researchers": "Investigadores",
+      "ongoingProjects": "Proyectos en curso y finalizados",
+      "publications": "Publicaciones"
+    },
+    "impactTitle": "Impacto que genera valor",
+    "impactText": "No CESS, a investigación vai além de la producción de conocimiento. Nossos estudios son dirigidos para la creación de soluciones capaces de generar impacto positivo, apoyar a toma de decisiones, impulsionar a innovación y promover o desarrollo sostenible. De esta forma, contribuimos para la construcción de sistemas más eficientes, resilientes y alineados a las necesidades de la sociedad y del medio ambiente.",
+    "approachTitle": "Nuestro enfoque",
+    "approachText": "El CESS adota una abordagem integrada que une investigación científica, desarrollo tecnológico y aplicación prática, con foco en la generación de soluciones para desafíos reales de los sectores marítimo, industrial y ambiental. El objetivo es transformar conocimiento acadêmico em resultados aplicados y de impacto. \n \n Los proyectos son desenvolvidos de forma interdisciplinaria, involucrando áreas como ingeniería, ciência de datos, gestión y sostenibilidad. Essa combinacción permite enfrentar problemas complejos, como desmantelamiento offshore, logística portuaria y reciclagem de materiales, de maneira más eficiente y inovadora. \n \n El centro también fortalece a colaboración con instituciones y empresas, promoviendo a conexão entre universidade y sociedad. Toda a atuacción es guiada por princípios de sostenibilidad, seguridad y responsabilidad social, búsquedando equilíbrio entre eficiencia, innovación y reducción de impactos ambientales.",
+    "researchSectionTitle": "Nuestras áreas de investigación",
+    "researchSectionText": "Atuamos em temas estratégicos para el desarrollo sostenible y o sector naval.",
+    "impactCards": {
+      "sustainableSolutions": "Soluciones sostenibles",
+      "sustainableSolutionsText": "Desenvolvemos tecnologías que reducen impactos y promueven eficiencia.",
+      "talentTraining": "Formación de talentos",
+      "talentTrainingText": "Capacitamos profesionales y estudiantes para els desafíos del futuro.",
+      "scientificProduction": "Producción científica",
+      "scientificProductionText": "Geramos conocimiento relevante con impacto nacional y internacional.",
+      "socialImpact": "Impacto social",
+      "socialImpactText": "Contribuímos para la calidad de vida y o desenvolvimento de la sociedad."
+    },
+    "publicationsTitle": "Publicaciones",
+    "publicationsText": "Conozca nuestros artículos publicados",
+    "publications": {
+      "id1": {
+        "title": "Identificación de los riesgos asociados à aplicación de revestimentos poliméricos en el transporte ferroviario de mineral de hierro",
+        "description": "El Brasil, gran produtor de mineral de hierro, utiliza majoritariamente o transporte ferroviario, que está asociado à emisión de polvo por arraste eólico. Essas partículas impactam a qualidade del ar, a saúde pública y geram prejuízos económicos en diferentes sectores. Como forma de mitigacción, destacam-se soluciones poliméricas que formam un filme protetor sobre a carga, reduzindo a dispersão de polvo. No entanto, su eficácia puede variar debido a fatores técnicos, climáticos y operacionais.",
+        "year": "2025",
+        "authors": "Bárbara Louise Lemos Drumond Silva, Henrique Rocha, Letícia Vitorazi, Newton Narciso Pereira"
+      },
+      "id2": {
+        "title": "Gestión de materiales peligrosos sólidos en el desmantelamiento de embarcaciones: impactos ambientales y estratégias de reciclagem",
+        "description": "Ao atingirem su tempo de vida útil, buques y plataformas marítimas son encaminhadas para desmantelamiento. Los materiales peligrosos que hacen parte de la estrutura de las embarcaciones emergem como pontos de gran preocupacción debido à complexidade de su natureza química, lo que os hacen un gran desafio para la reciclagem naval, para la saúde de los ecosistemas y de la vida humana. En este contexto, o presente trabalho caracteriza os materiales peligrosos sólidos en términos de su ocorrência em embarcaciones, os impactos ambientales y a la salud procedentes de su manejo, y práticas emergentes para su gerenciamento mediante de una investigación bibliográfica exploratoria. Los resultados sugerem a necessidade del atendimento a las normatizacciones de reciclagem para garantizar a destino final ambientalmente adecuada de esos materiales.",
+        "year": "2025",
+        "authors": "Denise de Castro Bertagnolli, Eduarda Campos Martins, José Mauro Moraes Juníor, Juliana Rodrigues Lima de los Santos, Maria Eduarda Aguiar Mariano, Milene França, Newton Narciso Pereira"
+      },
+      "id3": {
+        "title": "Proposta de economia circular en Brasil para els itens de mobiliário removidos de las embarcaciones",
+        "description": "La reciclaje de buques es una prática esencial para el desarrollo sostenible, pois reduce riesgos ambientales y operacionais y promove a economia circular al reaproveitar materiales de embarcaciones em fin de vida. El estudio analisa o reuso social de mobiliários retirados de buques en Brasil, utilizando una abordagem cualitativa basada em estudio de caso. Foram selecionados 198 itens de una plataforma flutuante en el Espírito Santo para posible doacción. Los destinos considerados incluyen instituciones sociales como ONGs, igrejas, asilos, creches y escolas, levando em cuenta necesidades, localizacción, costos y aspectos estratégicos de la empresa doadora.",
+        "year": "2025",
+        "authors": "Camila Aparecida Maciel de la Silveira, Newton Narciso Pereira, Thales Pamplona Barroso Meireles, Leilane Louzada Lima, Bárbara Louise Lemos Drumond Silva, Felipe Ferreira Lacerda"
+      },
+      "id4": {
+        "title": "Gestión de compostos orgânicos presentes em retardantes de chama y fluidos refrigerantes en la reciclaje de embarcaciones",
+        "description": "El desmantelamiento de buques y plataformas marítimas exige reciclagem em instalacciones apropriadas debido à presença de substâncias perigosas como PFOS, PCBs, PBBs, PBDEs, SCCPs y ODS, que pueden causar impactos ambientales y à salud humana por su persistência y toxicidade. El estudio analisa a ocorrência de esos compostos em buques, especialmente retardantes de chama y fluidos refrigerantes, mediante de revisión bibliográfica. Conclui-se que a gestión segura de esos materiales depende de la identificación via Inventário de Materiales Perigosos (IHM), de la segregacción de poluentes orgânicos persistentes y del controle de substâncias destruidoras de la camada de ozônio, garantizando su destino adecuada y reduzindo riesgos ambientales.",
+        "year": "2025",
+        "authors": "Juliana Rodrigues Lima de los Santos, Eduarda Campos Martins, Giovana de la Silva Joaquim, Lorena Barreto Braz, Denise de Castro Bertagnolli, Newton Narciso Pereira"
+      },
+      "id5": {
+        "title": "Gerenciamento de materiales radioativos de ocorrência natural en la industria de petróleo y gas: una análisis basada em matriz SWOT",
+        "description": "Este trabalho aborda o gerenciamento de Materiales Radioativos de Ocorrência Natural (NORM) gerados en la industria de petróleo y gas, destacando a importância de su adecuada gestión para la proteção de los ecosistemas y de la salud humana. El estudio tiene como objetivo analizar ese gerenciamento en Brasil mediante de la construcción de una matriz SWOT, identificando forças, fraquezas, oportunidades y ameaças, con base em un revisión bibliográfica qualitativo y exploratório. Los resultados evidencian estratégias y alternativas para el tratamiento de los residuos, con destaque para la técnica de vitrificacción como solución promissora. Observa-se que os principales desafíos estão relacionados à ausência de locais apropriados para la disposición final de los rejeitos, apesar de la existência de regulaciones nacionais específicas. Conclui-se que a gestión eficaz de los NORM requer marcos regulatorios sólidos, infraestructura adecuada, controles técnicos y mayor conscientizacción, sendo fundamental o desenvolvimento de políticas públicas y investigacións orientadas a soluciones sostenibles diante del aumento de la generación de esos residuos en el sector de petrpetróleo y gas.",
+        "year": "2025",
+        "authors": "Misael Santini de Freitas, Maria Eduarda Aguiar Mariano, Camila Aparecida Maciel de la Silveira, Denise de Castro Bertagnolli, Guilherme Coltri Peres Ramos, Newton Narciso Pereira"
+      },
+      "id6": {
+        "title": "Potencial de generación de créditos de carbono en la reciclagem de grandes embarcaciones en Brasil",
+        "description": "Este estudio analisa o potencial de generación de créditos de carbono en la reciclagem del FPSO Cidade de Niterói, comparando dois cenários: reciclagem en territorio nacional y exportacción de la unidade para la Dinamarca. Foram estimadas as emisiones de gases de efecto invernadero (GEE) associadas al transporte marítimo y as emisiones evitadas por la reciclagem del aço, considerandlo que cada tonelada de sucata metálica reaproveitada evita a emisión de 1,5 tCO₂eq em comparacción à produção primária. Los los resultados indican que a reciclagem en Brasil puede reducir aproximadamente 2.420 tCO₂eq em emisiones de transporte y evitar cerca de 56.400 tCO₂eq mediante del reaproveitamento de cerca de 37 mil toneladas de aço, totalizando un potencial de 58.820 créditos de carbono. El valor estimado de esos créditos en el mercado voluntário internacional es de aproximadamente US$ 384 mil. Conclui-se que a internalizacción de la reciclagem de unidades offshore en Brasil traz beneficios ambientales, económicos y estratégicos, contribuyendo para la economia circular, a reducción de la pegada de carbono y o fortalecimento de la cadeia siderúrgica nacional, em alinhamento a las metas de descarbonizacción y à transição para una siderurgia de baixo carbono.",
+        "year": "2025",
+        "authors": "José Mauro Moraes Junior, Maria Eduarda Schumann, Camila Aguiar Diniz, Camila Aparecida Maciel de la Silveira, Newton Narciso Pereira, Denise de Castro Bertagnolli"
+      },
+      "id7": {
+        "title": "Reciclagem de embarcaciones militares: un levantamento de las práticas internacionais",
+        "description": "Este estudio analisa os desafíos del desmantelamiento y reciclaje de embarcaciones militares en Brasil, considerando aspectos logísticos, ambientales, legais y tecnológicos que impactam a eficiencia del processo y elevam o riesgo de passivos socioambientales. Destaca-se a ausência de un marco regulatorio federal consolidado y de estaleiros certificados, lo que limita a adoção de práticas alineadas a padrões internacionais, como a Convenio de Hong Kong (2009) y directrices de la Organizacción Marítima Internacional (IMO). La investigación, basada em revisão de estudios nacionais y internacionais, identifica entraves, oportunidades y recomendacciones para el sector, evidenciando a reciclaje de buques como un vetor estratégico capaz de generar empregos calificados, fortalecer a Base Industrial de Defesa y contribuir para la economia circular. Como contribuição, propõe-se un modelo nacional estruturado em três eixos — técnico-ambiental, institucional y estratégico-industrial — con ênfase en la creación de centros de reciclagem certificados mediante de alianzas público-privadas. El modelo busca reducir a improvisacción, ampliar a rastreabilidade y consolidar a soberania ambiental y tecnológica de Brasil en el sector de defesa.",
+        "year": "2025",
+        "authors": "José Mauro Moraes Junior, Maria Eduarda Schumann, Camila Aguiar Diniz, Camila Aparecida Maciel de la Silveira, Newton Narciso Pereira, Denise de Castro Bertagnolli"
+      },
+      "id8": {
+        "title": "Los impactos de la ratificacción de la convención de Hong Kong en la destino de residuos proveniente del desmantelamiento naval",
+        "description": "Las buques y plataformas marítimas deben ser recicladas em instalacciones adecuadas al final de su vida útil, porém a mayor parte del desmantelamiento mundial todavía ocurre en el Sul de la Ásia, debido a los baixos costos y à menor rigidez de las normas ambientales y trabalhistas. Este estudio analisa ese cenário mediante de una investigación cualitativa basada em relatórios de la NGO Shipbreaking Platform (2012–2025), utilizando o Power BI para evaluar indicadores de destino de buques. Los resultados muestran que, antes de la entrada em vigor de la Convenio Internacional de Hong Kong (HKC) em 2025, o fluxo de embarcaciones para la região permaneció praticamente constante, indicandlo que a convenio, por si só, puede não ser suficiente para lalterar ese padrão. Conclui-se que son necesarios nuevos indicadores, mayor supervisión internacional y medidas complementares para promover una reciclagem naval más segura y sostenible.",
+        "year": "2025",
+        "authors": "Thales Pamplona Barroso Meireles, Giovana de la Silva Joaquim, Juliana Rodrigues Lima de los Santos, Vitor de los Santos Ortiz, Laís Souza de la Silveira, Newton Narciso Pereira"
+      },
+      "id9": {
+        "title": "Aplicación del Building Information Modeling (BIM) en la gestión integrada de SMS durante a reciclagem de plataformas offshore",
+        "description": "El envelhecimento de las unidades offshore tiene intensificado as actividades de desmantelamiento y reciclagem en la industria de petróleo y gas, tornando esencial a adoção de métodos que garantam a rastreabilidade y a integridade de las información al longo de todo o ciclo de vida de esas instalacciones. No Brasil, a creciente demanda por desmantelamiento evidencia a necessidade de soluciones que promovam seguridad, eficiencia y sostenibilidad en la destino de las estruturas desativadas. En este contexto, a digitalizacción de datos y a aplicación de la metodología Building Information Modeling (BIM) destacam-se como estratégias para integrar información técnicas, representar con precisão o estado real de las unidades y apoyar decisões durante a reciclagem, contribuyendo para procesos más controlados, rastreáveis y ambientalmente responsáveis.",
+        "year": "2025",
+        "authors": "Mathues Rodrigues de Sá de la Silva Capella, Roger Matsumoto Moreira, Newton Narciso Pereira"
+      },
+      "id10": {
+        "title": "Desempenho de cortina de bolhas frente à bioincrustacción marinha en el Porto del Açu (RJ)",
+        "description": "La bioincrustacción, caracterizada por el acúmulo indesejado de organismos em superficies submersas, representa un desafio significativo para diversos sectores, incluyendo transporte marítimo, aquicultura y industrias de energia. Esse fenômeno aumenta o arrasto hidrodinâmico em cascos de buques, resultando em mayor consumo de combustível. Diversas técnicas son usadas para combater a bioincrustacción. Dentre elas os métodos tradicionais, como eliminación manual y jato de alta pressão, que son eficazes em pequeña escala, mas demandam mão de obra intensiva, son onerosos y frecuentemente prejudiciais al medio ambiente, y as tintas anti-incrustantes, que embora eficazes, geram preocupacciones ambientales debido al uso de biocidas como o tributilestanho (TBT), banido em 2008, y cujos substitutos todavía tienen eficácia y impactos incertos. En este contexto, cresce a búsqueda por métodos alternativos más eficazes y sostenibles, entre os quais se destacam as cortinas de bolhas y fluxos de aeracción, capaces de criar condições desfavoráveis al sentamento de organismos incrustantes. El presente estudio avaliou a aplicación de cortinas contínuas de bolhas para suprimir a bioincrustacción em placas experimentais (PE) instaladas em aguas tropicais en el Porto del Açu, Rio de Janeiro, Brasil",
+        "year": "2025",
+        "authors": "Bárbara Louise Lemos Drummons Silva, rafael de Senna Assis, Allan de Oliveira Alves Alberice, Rodrigo Soares Pessanha D'Almeida, Newton Narciso Pereira"
+      },
+      "id11": {
+        "title": "Reciclagem de buques y plataformas offshore: revisão de las tecnologías de corte y sus aplicacciones en el cenário global",
+        "description": "Este trabalho analisa criticamente as tecnologías de corte aplicadas en el desmonte de buques y plataformas offshore, comparando su eficiencia, impactos ambientales y riesgos laborais. La metodología combina revisión bibliográfica em bases como Scopus y Web of Science con análisis de datos industriais a partir de websites. Los resultados muestran que métodos sostenibles, como jato d'agua, superam técnicas tradicionais, como oxigás, en términos de seguridad y sostenibilidad, especialmente em diques secos. Conclui-se que o Brasil, con su potencial hídrico y energético, puede liderar a adoção de tecnologías sostenibles durante a reciclagem de plataformas, alinhando produtividade à economia circular.",
+        "year": "2025",
+        "authors": "José Mauro Moraes Junior, Fernanda Santos Augusto, Bruna Sartes Barbosa, Denise de Castro Bertagnolli, Newton Narciso Pereira, Milene França, Carlos Alexandre Alves Vasconcellos"
+      },
+      "id12": {
+        "title": "Ocorrência de NORM em unidades de produção de petróleo FPSO: impactos y fatores de decisão para el destino de la reciclagem após o desmantelamiento",
+        "description": "La industria brasileña de petróleo y gas enfrenta un aumento en las actividades de desmantelamiento de FPSOs, impulsionado por el envelhecimento de las unidades offshore y por los investimentos previstos en el sector. Este estudio analisa os desafíos económicos, ambientales, técnicos y de seguridad asociados al processo, con ênfase en la gestión de Materiales Radioativos de Ocorrência Natural (NORM). Embora normas internacionais estabeleçam directrices para la reciclagem segura de embarcaciones, a limitada capacidade de los estaleiros brasileños para tratar FPSOs contaminados con NORM frecuentemente leva à exportacción de esas unidades, aumentando costos y incertezas. Conclui-se que es necesario ampliar a infraestructura y mejorar as técnicas de processamento en Brasil para garantizar una gestión sostenible y segura del desmantelamiento de esas instalacciones.",
+        "year": "2025",
+        "authors": "Guilherme Coltri Peres Ramos, Newton Narciso Pereira"
+      },
+      "id13": {
+        "title": "Vitrificacción de residuos perigosos de la reciclaje de buques: soluciones de economia circular para lamianto y fibras vítreas sintéticas",
+        "description": "Este estudio investiga a reciclagem de materiales peligrosos gerados durante o desmantelamiento de embarcaciones, con foco en las fibras vítreas sintéticas (SVFs) y en el amianto. La investigación propõe a incorporacción de esos materiales em una matriz vítrea, mediante del processo de vitrificacción con pentóxido de nióbio (Nb₂O₅), para produzir coprodutos seguros y reutilizáveis. Análisiss de amostras coletadas em buques y plataformas offshore em processo de reciclagem en Brasil confirmaram a presença de SVFs, enquanto o amianto não fue identificado. Los materiales obtidos apresentaram estrutura amorfa y propriedades térmicas compatíveis con vidros, demonstrando o potencial de la vitrificacción para transformar residuos perigosos em produtos de valor agregado, contribuyendo para la reciclagem sostenible de embarcaciones y para el fortalecimento de la economia circular.",
+        "year": "2025",
+        "authors": "Newton Narciso Pereira, Denise de Castro Bertagnolli, Ladário de la Silva, Eliel Eleutério Faria, José Mauro Moraes Junior, Munique Eva Paiva de Araujo de Monteiro Barros, Tainara Alves Miranda, Eduardo de Oliveira Lima, Vitor Duarte de la Silva Almeida"
+      },
+      "id14": {
+        "title": "Mapeamento de práticas sostenibles ​​en la reciclaje de buques",
+        "description": "Este estudio analisa a industria de reciclaje de embarcaciones, con ênfase en la creciente demanda por desmantelamiento de buques em fin de vida útil, especialmente en países em desenvolvimento. La investigación, de caráter qualitativo y exploratório basada em revisão de la literatura, tiene como objetivo identificar as mejores prácticas para el processo de desmantelamiento. Los resultados apontam desafíos relacionados à gestión, al medio ambiente y à salud y seguridad ocupacional, destacando a deficiencia en la comunicacción entre as partes interessadas, a contaminación de la agua y os acidentes de trabalho. Como recomendacciones, propõem-se o aprimoramento de la comunicacción, a adoção de tecnologías más sostenibles y o fortalecimento de las acciones de capacitacción y del uso de equipos de proteção individual. Conclui-se que a implementación de práticas más seguras y sostenibles representa un avanço fundamental para el desenvolvimento de la industria de reciclagem naval.",
+        "year": "2025",
+        "authors": "Camilla Aparecida Maciel de la Silveira, Denise de Castro Bertagnolli, Newton Narciso Pereira, Prisila de la Cunha Jacomé Vidal, José Augusto de Oliveira"
+      },
+      "id15": {
+        "title": "Reciclagem de buques como estratégia de sostenibilidad y desenvolvimento econômico en el sector marítimo brasileño, con foco en la implementación de una unidade en el Porto del Açu",
+        "description": "El desmantelamiento en el sector de petróleo y gas engloba a desativacción definitiva de instalacciones, o abandono de poços, aliminación de estruturas, a destino adecuada de materiales y a recuperacción ambiental. El Brasil ocupa a terceira posição mundial em potencial de desmantelamiento, con investimentos estimados em R$ 25 bilhões, concentrados principalmente en la Bacia de Campos. Até 2029, a Petrobras prevê o desmantelamiento de diversas unidades offshore, reforçando o caráter estratégico dessa atividade para la industria naval, con potencial para generar empregos, promover innovación tecnológica y impulsionar a reciclagem sostenible y o gerenciamento adecuado de residuos. Entretanto, a mayor parte de la reciclagem mundial de embarcaciones todavía ocurre en países del Sul de la Ásia, evidenciando a necessidade de ampliar a capacidade nacional para el processamento sostenible de esas estruturas.",
+        "year": "2025",
+        "authors": "Caroline Alves Gonzaga, Newton Narciso Pereira, Camila Aparecida Maciel de la Silveira"
+      },
+      "id16": {
+        "title": "Protocolo para seleção de equipos de proteção individual (EPI) en la reciclagem de buques y plataformas offshore",
+        "description": "La reciclagem de buques y plataformas offshore envolve a recuperacción de materiales y componentes al final de la vida útil de las estruturas, sendo una atividade complexa que presenta riesgos ocupacionais, ambientales y operacionais. La adoção adecuada de equipos de proteção individual (EPIs), aliada al cumplimiento de normas nacionais y internacionais, como a Convenio de Hong Kong y o Regulamento Europeu 1257/2013, es fundamental para garantizar a seguridad de los trabajadores y a sostenibilidad del processo. Además, a gestión de materiales peligrosos, a proteção ambiental y a capacitacción técnica son fatores esenciales para una reciclagem segura y eficiente. Ante los elevados investimentos previstos em proyectos de desmantelamiento en Brasil, o fortalecimento de la capacidade nacional para realizar essas operaciones de forma sostenible hace-se estratégico para el desenvolvimento de la industria.",
+        "year": "2025",
+        "authors": "Cássia Andréa Ruotolo Morano, Newton Narciso Pereira"
+      },
+      "id17": {
+        "title": "Ocorrência de NORM em unidades de produção de petróleo tipo FPSO: impactos y fatores decisórios para el destino de reciclagem após o desmantelamiento",
+        "description": "La industria brasileña de petrpetróleo y gas enfrenta un aumento en las actividades de desmantelamiento debido al envelhecimento de las unidades de produção offshore y a los investimentos planejados en el sector. Este estudio analisa os aspectos económicos, ambientales, técnicos y de seguridad del desmantelamiento de plataformas, con especial atención en el impacto de Materiales Radioativos Naturais (NORM) en la reciclagem de unidades offshore. Embora as regulaciones internacionais promovam a reciclagem segura y ambientalmente correcta de buques, a capacidade limitada de las instalacciones brasileñas para gerenciar estruturas contaminadas por NORM y a ausência de legislación nacional específica representan desafíos significativos. El estudio avalia os potenciais destinos de reciclagem, a capacidade de los estaleiros de atender à demanda futura y a sostenibilidad de las instalaciones de reciclaje disponibles, destacando a necessidade de fortalecer a infraestructura y o marco regulatorio de Brasil para el gerenciamento seguro y sostenible de plataformas offshore descomissionadas.",
+        "year": "2024",
+        "authors": "Guilherme Coltri Peres Ramos, Newton Narciso Pereira"
+      },
+      "id18": {
+        "title": "El papel de Brasil en la industria de la reciclagem naval: una análisis de los imbricamentos regulatorios y possíveis soluciones",
+        "description": "Este estudio analisa os desafíos regulatorios para el desenvolvimento de la reciclagem verde de embarcaciones en Brasil diante del aumento previsto de las actividades de desmantelamiento de plataformas offshore. Com base em una revisión bibliográfica y jurídica, a investigación destaca que a ausência de una legislación nacional específica y a não adesão de Brasil a las principales convenções internacionais geram inseguridad jurídica y dificultam investimentos en el sector. Además, a proibição de la importacción de residuos perigosos prevista en la Convenio de la Basileia puede limitar a importacción de embarcaciones destinadas à reciclagem, una vez que esses materiales también son contemplados por la Convenio de Hong Kong. Conclui-se que a creación de un marco regulatorio nacional o a adesão a los padrões internacionais es esencial para viabilizar a reciclagem sostenible de embarcaciones y fortalecer a competitividade de Brasil nesse mercado.",
+        "year": "2024",
+        "authors": "Thales Pamplona Barrosos Meireles, Denise de Castro Betagnolli, Priscila de la Cunha Jacomé Vidal, Newton Narciso Pereira"
+      },
+      "id19": {
+        "title": "CRÉDITO DE CARBONO E SEU POTENCIAL DE ALAVANCAGEM DA INDÚSTRIA DE DESCOMISSIONAMENTO DE ATIVOS OFFSHORE, VISANDO La RECICLAGEM DE EMBARCAÇÕES NO BRASIL",
+        "description": "Este estudio investiga a relacción entre a reciclagem de plataformas offshore descomissionadas y a generación de créditos de carbono en el contexto brasileño. La investigación destaca que a reciclaje de embarcaciones favorece a reuso del aço, contribuyendo para la reducción de las emisiones de gases de efecto invernadero y para la produção de aço de menor impacto ambiental. Mediante una análisis comparativa de la reciclagem de la plataforma P-32 en Brasil em relacción al envio de la unidade para reciclagem en el exterior, o estudio demonstra que a realizacción de la atividade en territorio nacional puede reducir as emisiones associadas al transporte marítimo y ampliar os beneficios ambientales y económicos de la operación. Conclui-se que a integración entre desmantelamiento, reciclagem y mercado de créditos de carbono representa una oportunidade para fortalecer práticas sostenibles y apoyar as metas de descarbonizacción de la industria de petróleo y gas.",
+        "year": "2024",
+        "authors": "Newton Narciso Pereira, André Gabriel Sochacsewski, Guilherme Coltri Peres Ramos, José Mauro Moraes Junior, Guilherme Ciríaco Ribeiro"
+      }
+    },
+    "publicationbutton": "Ver más"
+  },
+  "team": {
+    "categories": {
+      "coordination": "Coordinación",
+      "professors": "Profesores",
+      "researchers": "Investigadores",
+      "support": "Apoyo especializado",
+      "scholarshipHolders": "Becarios"
+    },
+    "positions": {
+      "generalCoordinator": "Coordinador general",
+      "scientificCoordinator": "Coordinadora científica",
+      "researcher": "Investigador"
+    },
+    "roles": {
+      "engineeringProduction": "Ingeniería de Producción",
+      "navalOceanEngineering": "Ingeniería Naval y Oceánica",
+      "chemistryHazmat": "Química y Materiales Peligrosos (HAZMAT)",
+      "metallurgicalMaterialsEngineering": "Ingeniería Metalúrgica y de Materiales",
+      "mechanicalEngineering": "Ingeniería Mecánica",
+      "occupationalSafety": "Ingeniería de Seguridad Laboral",
+      "electricalEngineering": "Ingeniería Eléctrica",
+      "softwareEngineering": "Ingeniería de Software",
+      "computerScience": "Ciencias de la Computación",
+      "informationSystems": "Sistemas de Información",
+      "logistics": "Logística",
+      "architectureUrbanism": "Arquitectura y Urbanismo",
+      "civilEngineering": "Ingeniería Civil",
+      "appliedMathematics": "Matemática Aplicada",
+      "managementSystems": "Sistemas de Gestión",
+      "transportEngineering": "Ingeniería de Transportes",
+      "chemistry": "Química",
+      "physics": "Física",
+      "metallurgicalEngineering": "Ingeniería Metalúrgica",
+      "navalEngineering": "Ingeniería Naval",
+      "sociologyLaw": "Sociología y Derecho",
+      "chemicalEngineering": "Ingeniería Química",
+      "chemicalBiochemicalProcessEngineering": "Ingeniería de Procesos Químicos y Bioquímicos",
+      "languages": "Letras",
+      "biologicalSciences": "Ciencias Biológicas",
+      "radioprotection": "Radioprotección",
+      "dosimetry": "Dosimetría",
+      "oceanology": "Oceanología",
+      "aquaticBiology": "Biología en Ambientes Acuáticos Continentales",
+      "industrialAssembly": "Montaje Industrial",
+      "administration": "Administración",
+      "electricalElectronicEngineering": "Ingeniería Eléctrica/Electrónica",
+      "technologyDevelopment": "Desarrollo Tecnológico",
+      "constitutionalLaw": "Derecho Constitucional",
+      "petroleumEngineering": "Ingeniería de Petróleo",
+      "materialsEngineering": "Ingeniería de Materiales",
+      "RH": "Recursos Humanos",
+      "design": "Diseño"
+    }
+  },
+  "teamPage": {
+    "title": "Nuestro equipo",
+    "description": "Trabalhamos de forma colaborativa y interdisciplinar para generar conocimiento aplicado, formar talentos y desenvovler soluciones sostenibles para els desafíos de la sociedad.",
+    "characteristics": {
+      "coordination": "Coordinación",
+      "researchers": "Investigadores",
+      "support": "Apoyo especializado",
+      "students": "Estudiantes",
+      "collaborators": "Colaboradores"
+    },
+    "characteristicsText": {
+      "coordination": "Liderança estratégica y gestión de actividades de investigación y innovación.",
+      "researchers": "Profissionais con ampla experiencia en diferentes áreas del conocimiento.",
+      "students": "Formación prática y acadêmica con enfoque en investigación y impacto.",
+      "collaborators": "Apoio técnico, administrativo y socios institucionais."
+    },
+    "categories": {
+      "coordination": "Coordinación",
+      "professors": "Profesores",
+      "researchers": "Investigadores",
+      "scholarshipHolders": "Becarios"
+    },
+    "lattesButton": "Ver más",
+    "backButton": "Conozca a nuestros miembros ❯",
+    "formerMembers": "Conozca a nuestros exmiembros ❯"
+  },
+  "exMembersPage": {
+    "title": "Exmiembros",
+    "text": "El CESS reconhece y agradece a contribuição de todos os investigacióndores, professores, bolsistas y colaboradores que fizeram parte de su trajetória. Seu trabalho ajudou a construir a base de conocimiento y innovación que impulsiona nuestras actividades hasta hoy.",
+    "backButton": "❮ Volver al equipo actual"
+  },
+  "modal": {
+    "close": "Cerrar modal"
+  },
+  "detailsPage": {
+    "backButton": "❮ Volver a Proyectos",
+    "overviewTitle": "Descripción general",
+    "objectiveTitle": "Objetivo",
+    "methodologyTitle": "Metodología",
+    "resultsTitle": "Resultados esperados",
+    "highlightsTitle": "Aspectos destacados del proyecto",
+    "impactsTitle": "Impactos del proyecto",
+    "galleryTitle": "Galería",
+    "imageAlt": "Imagen",
+    "download": "Documentación",
+    "notFound": "Proyecto no encontrado",
+    "notFoundText": "El proyecto solicitado no está disponible.",
+    "openImage": "Abrir imagen",
+    "imagePreview": "Vista previa de la imagen"
+  },
+  "impacts": {
+    "PROJECT1": {
+      "0": {
+        "title": "Ambientales",
+        "description": "Reducción de impactos ambientales y cumplimiento de normas internacionales de reciclaje seguro."
+      },
+      "1": {
+        "title": "Económicos",
+        "description": "Reducción de costos, retrabajo y riesgos asociados a retrasos, sanciones y pasivos ambientales."
+      },
+      "2": {
+        "title": "Sociales",
+        "description": "Reducción de la exposición de trabajadores a materiales peligrosos y áreas críticas, contribuyendo a mejores condiciones de salud y seguridad."
+      }
+    },
+    "PROJECT2": {
+      "0": {
+        "title": "Conservación marina",
+        "description": "Apoyo a la protección de la biodiversidad y a la gestión ambiental."
+      },
+      "1": {
+        "title": "Uso sostenible",
+        "description": "Mejora de las condiciones para el uso responsable de los recursos marinos."
+      }
+    },
+    "PROJECT3": {
+      "0": {
+        "title": "Trazabilidad",
+        "description": "Mayor confiabilidad y seguimiento continuo de materiales durante todo el ciclo de vida del activo."
+      },
+      "1": {
+        "title": "Eficiencia operativa",
+        "description": "Automatización de inventario, inspección y mantenimiento con menor retrabajo manual."
+      }
+    },
+    "PROJECT4": {
+      "0": {
+        "title": "Conservación marina",
+        "description": "Apoyo a la protección de la biodiversidad y a la gestión ambiental."
+      },
+      "1": {
+        "title": "Uso sostenible",
+        "description": "Mejora de las condiciones para el uso responsable de los recursos marinos."
+      }
+    },
+    "PROJECT5": {
+      "0": {
+        "title": "Conservación marina",
+        "description": "Apoyo a la protección de la biodiversidad y a la gestión ambiental."
+      },
+      "1": {
+        "title": "Uso sostenible",
+        "description": "Mejora de las condiciones para el uso responsable de los recursos marinos."
+      }
+    },
+    "PROJECT6": {
+      "0": {
+        "title": "Investigación e innovación",
+        "description": "Generación de conocimiento técnico y científico aplicable al desmantelamiento y al reciclaje."
+      },
+      "1": {
+        "title": "Apoyo a la decisión",
+        "description": "Desarrollo de métodos y tecnologías que mejoran las decisiones durante el ciclo de vida del activo."
+      }
+    },
+    "PROJECT7": {
+      "0": {
+        "title": "Cumplimiento regulatorio",
+        "description": "Apoyo a la planificación del cierre de pozos alineada con los requisitos de la ANP y buenas prácticas del sector."
+      },
+      "1": {
+        "title": "Gestión de riesgos",
+        "description": "Mejora de la evaluación de riesgos operativos y del subsuelo para el cierre de pozos BECCS."
+      }
+    },
+    "PROJECT8": {
+      "0": {
+        "title": "Infraestructura portuaria",
+        "description": "Evaluación de capacidad y adecuaciones necesarias para operaciones de desmantelamiento offshore."
+      },
+      "1": {
+        "title": "Desarrollo regional",
+        "description": "Conocimiento aplicado y capacitación de gestores públicos para decisiones sobre reciclaje y logística portuaria."
+      }
+    },
+    "PROJECT9": {
+      "0": {
+        "title": "Eficiencia logística",
+        "description": "Reducción de la absorción de humedad y de las pérdidas asociadas al transporte y manejo del mineral de hierro."
+      },
+      "1": {
+        "title": "Control ambiental",
+        "description": "Mitigación de emisiones eólicas de partículas mediante soluciones de protección superficial del mineral."
+      }
+    },
+    "PROJECT10": {
+      "0": {
+        "title": "Planificación portuaria",
+        "description": "Estructuración conceptual de una instalación para reciclaje de buques y plataformas en la Terminal Barra do Furado."
+      },
+      "1": {
+        "title": "Reciclaje sostenible",
+        "description": "Integración de requisitos técnicos, ambientales, regulatorios y operativos para una implantación segura."
+      }
+    },
+    "PROJECT11": {
+      "0": {
+        "title": "Eficiencia operativa",
+        "description": "Aplicación de principios Lean para reducir desperdicios, incertidumbres y retrabajo en la limpieza y el desmantelamiento."
+      },
+      "1": {
+        "title": "Desmantelamiento sostenible",
+        "description": "Apoyo al reciclaje de instalaciones offshore considerando criterios económicos, ambientales y sociales."
+      }
+    },
+    "PROJECT12": {
+      "0": {
+        "title": "Infraestructura portuaria",
+        "description": "Desarrollo de alternativas de atraque y terminal de pasajeros compatibles con la operación de cruceros durante la COP30."
+      },
+      "1": {
+        "title": "Capacitación y legado",
+        "description": "Transferencia de conocimiento para apoyar la gestión y la operación portuaria después de implantar la infraestructura."
+      }
+    }
+  },
+  "highlights": {
+    "PROJECT1": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT2": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT3": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT4": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT5": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT6": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT7": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT8": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT9": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT10": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT11": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    },
+    "PROJECT12": {
+      "h1": "Módulos",
+      "h2": "Procesos",
+      "h3": "Años",
+      "h4": "Precisión"
+    }
+  },
+  "contactPage": {
+    "title": "Póngase en contacto",
+    "text": "Estamos à disposição para responder dúvidas, discutir alianzas y apresentar nuestras áreas de investigación.",
+    "namePlaceholder": "Nombre",
+    "emailPlaceholder": "Correo electrónico",
+    "subjectPlaceholder": "Asunto",
+    "messagePlaceholder": "Mensaje",
+    "sendButton": "Enviar mensaje",
+    "sending": "Enviando...",
+    "successMessage": "✅ ¡Mensaje enviado correctamente! Nos pondremos en contacto pronto.",
+    "errorMessage": "Error al enviar el formulario:"
+  },
+  "contactWork": {
+    "title": "Trabaja con Nosotros",
+    "text": "Únete a nuestro equipo. Completa el siguiente formulario para registrar tu perfil en nuestro banco de talentos.",
+    "personal": {
+      "title": "Datos Personales y Ubicación",
+      "name": "Nombre completo",
+      "birthDate": "Fecha de nacimiento",
+      "email": "Correo electrónico",
+      "phone": "Teléfono/WhatsApp",
+      "state": "Estado",
+      "city": "Municipio donde vive",
+      "selectState": "Selecciona el estado",
+      "selectCity": "Selecciona el municipio",
+      "loadingCities": "Cargando municipios...",
+      "disability": "¿Es una persona con discapacidad?",
+      "disabilityDescription": "¿Qué discapacidad o necesidad de accesibilidad desea declarar?",
+      "yes": "Sí",
+      "no": "No"
+    },
+    "interest": {
+      "title": "Área de Interés Profesional",
+      "label": "Selecciona las funciones de interés",
+      "specialty": "Especialidad, área de estudio o actuación",
+      "options": {
+        "researcher": "Investigador(a)",
+        "student": "Estudiante becario",
+        "professor": "Profesor(a) investigador(a)",
+        "administrative": "Funciones administrativas",
+        "technology": "Tecnología",
+        "others": "Otros"
+      }
+    },
+    "education": {
+      "title": "Formación",
+      "help": "Agrega una o más formaciones académicas o cursos.",
+      "type": "Tipo de formación",
+      "course": "Curso / formación",
+      "institution": "Institución",
+      "status": "Situación",
+      "startYear": "Año de inicio",
+      "completionYear": "Año de conclusión o previsto",
+      "add": "Agregar formación",
+      "remove": "Eliminar formación",
+      "types": {
+        "highSchool": "Educación Secundaria",
+        "technical": "Curso Técnico",
+        "undergraduate": "Grado universitario",
+        "extension": "Curso / Extensión",
+        "specialization": "Posgrado / Especialización",
+        "mba": "MBA",
+        "master": "Maestría",
+        "doctorate": "Doctorado",
+        "postdoctoral": "Posdoctorado",
+        "other": "Otro"
+      },
+      "statuses": {
+        "completed": "Concluido",
+        "inProgress": "En curso",
+        "paused": "Pausado"
+      }
+    },
+    "experience": {
+      "title": "Experiencia Profesional y Académica",
+      "help": "Cuando exista experiencia, selecciona el rango de tiempo correspondiente.",
+      "professional": "Experiencia profesional en el área",
+      "research": "Experiencia en investigación científica",
+      "teaching": "Experiencia en docencia",
+      "none": "No posee",
+      "ranges": {
+        "less1": "Menos de 1 año",
+        "oneTo3": "De 1 a 3 años",
+        "threeTo7": "De 3 a 7 años",
+        "more7": "Más de 7 años"
+      }
+    },
+    "languages": {
+      "title": "Idiomas",
+      "help": "Escribe libremente el idioma e indica el nivel de dominio por habilidad.",
+      "language": "Idioma",
+      "reading": "Lectura",
+      "listening": "Comprensión auditiva",
+      "speaking": "Conversación",
+      "add": "Agregar idioma",
+      "remove": "Eliminar idioma",
+      "levels": {
+        "basic": "Básico",
+        "intermediate": "Intermedio",
+        "advanced": "Avanzado",
+        "fluent": "Fluido"
+      }
+    },
+    "availability": {
+      "title": "Disponibilidad y Modalidad",
+      "workModes": "Disponibilidad para trabajar",
+      "contracts": "Tipo de vínculo deseado",
+      "inPerson": "100% presencial",
+      "remote": "Remoto",
+      "hybrid": "Híbrido",
+      "clt": "CLT",
+      "scholarship": "Beca",
+      "internship": "Pasantía"
+    },
+    "additional": {
+      "title": "Información Complementaria",
+      "linkedin": "Enlace del perfil de LinkedIn",
+      "lattes": "Enlace del Currículo Lattes",
+      "github": "Enlace de GitHub",
+      "notes": "Otra información relevante",
+      "curriculum": "Adjuntar currículo (PDF)",
+      "curriculumHelp": "Archivo PDF dentro del límite configurado por el sistema."
+    },
+    "lgpd": {
+      "title": "Términos y Condiciones (LGPD)",
+      "text": "Declaro conocer y autorizo el tratamiento de mis datos personales para procesos de selección, gestión del banco de talentos, análisis de perfil y contacto sobre oportunidades compatibles, conforme a la Ley General de Protección de Datos de Brasil (Ley nº 13.709/2018).",
+      "label": "He leído y acepto el tratamiento de mis datos para los fines indicados."
+    },
+    "sendButton": "Enviar candidatura",
+    "sending": "Enviando...",
+    "successMessage": "Candidatura registrada con éxito. Gracias por tu interés.",
+    "errorMessage": "No fue posible registrar la candidatura."
+  },
+  "footer": {
+    "title": "Centro de Estudios para Sistemas Sostenibles",
+    "rights": "© 2026 CESS-UFF. Todos los derechos reservados.",
+    "followUs": "Síganos"
+  },
+  "common": {
+    "backToTop": "Volver arriba",
+    "close": "Cerrar",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "understood": "Entendido"
+  },
+  "categories": {
+    "Todos": "Todos",
+    "Logística e transporte": "Logística y transporte",
+    "Reciclagem de navios e Plataformas Offshore": "Reciclaje de buques y plataformas offshore",
+    "Mitigação dos impactos da bioincrustação em estruturas marinhas": "Mitigacción de los impactos de la bioincrustacción em estruturas marinhas",
+    "Redução da umidade em minério de ferro": "Reducción de la humedad en mineral de hierro",
+    "Logística portuária": "Logística portuaria",
+    "Logística humanitária": "Logística humanitaria"
+  },
+  "input": {
+    "clear": "Limpiar campo",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña"
+  },
+  "login": {
+    "backToHome": "Volver al sitio",
+    "title": "Área restringida",
+    "subtitle": "Acceso institucional para asistencia, actividades y seguimiento de proyectos del CESS",
+    "accesscontrol": "Control de acceso",
+    "accessacount": "Acceda a su cuenta",
+    "accesstext": "Ingrese su CPF y contraseña para acceder a su cuenta.",
+    "loginlabel": "CPF",
+    "userplaceholder": "Ingrese su CPF",
+    "passwordlabel": "Contraseña",
+    "passwordplaceholder": "Ingrese su contraseña",
+    "loginbutton": "Entrar",
+    "logintext1": "Acceso para estudiantes, administradores y responsables de proyectos.",
+    "logintext2": "Entorno restringido y protegido.",
+    "errormsg": "Error al iniciar sesión"
+  },
+  "menu": {
+    "mainAria": "Navegación principal",
+    "collapse": "Contraer menú",
+    "avatarAlt": "Avatar del usuario",
+    "logout": "Salir",
+    "logoutSystem": "Salir del sistema",
+    "close": "Cerrar menú"
+  },
+  "entity": {
+    "about": "Acerca de"
+  },
+  "guide": {
+    "defaultLead": "Orientaciones para esta área.",
+    "tips": "Consejos",
+    "registrationFlow": "Flujo de registro"
+  },
+  "card": {
+    "helpAria": "Ayuda sobre esta tarjeta",
+    "thisSection": "esta sección",
+    "helpTitle": "Ayuda"
+  }
+}

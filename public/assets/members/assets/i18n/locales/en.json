@@ -1,0 +1,978 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "research": "Research",
+    "projects": "Projects",
+    "team": "Team",
+    "contact": "Contact",
+    "languagePt": "PT",
+    "languageEn": "EN",
+    "languageEs": "ES",
+    "themeLabel": "Toggle theme",
+    "restrictArea": "Restrict Area"
+  },
+  "bannerHome": {
+    "mainTitle": "CESS",
+    "eyebrown": "Center for Sustainable Systems Studies",
+    "mainSubtitle": "We develop studies and technological solutions that promote positive impact on the environment and society.",
+    "ctaAbout": "Discover CESS",
+    "ctaResearch": "Research Areas ❯"
+  },
+  "bannerAbout": {
+    "title": "ABOUT",
+    "subtitle": "Meet the Center for Sustainable Systems Studies and its commitment to research and sustainability.",
+    "ctaHistory": "Discover our story",
+    "ctaPillars": "Our Pillars ❯"
+  },
+  "bannerProjects": {
+    "title": "PROJECTS",
+    "subtitle": "Learn about CESS projects and initiatives that promote innovation, applied research and sustainability.",
+    "mainText": "We develop projects that connect science, technology and positive impact to face real challenges."
+  },
+  "bannerResearch": {
+    "title": "RESEARCH",
+    "subtitle": "Learn about CESS research areas and studies that drive innovation and sustainability.",
+    "mainText": "We apply science and technology to understand complex challenges and develop sustainable solutions."
+  },
+  "bannerTeam": {
+    "title": "TEAM",
+    "subtitle": "Meet the CESS team, which works on building solutions for contemporary challenges.",
+    "mainText": "Our team brings together different areas of knowledge to promote research, innovation and sustainability collaboratively."
+  },
+  "info": {
+    "uFF": "Federal Fluminense University",
+    "school": "Department of Production Engineering",
+    "location": "Av. Desembargador Ellis Hermydio Figueira, nº 783, Aterrado, Volta Redonda-RJ",
+    "website": "www.cess.uff.br"
+  },
+  "home": {
+    "aboutTitle": "About CESS",
+    "aboutText": "The Center for Sustainable Systems Studies (CESS) develops applied research and innovative solutions focused on the sustainability of maritime, industrial and environmental systems. Acting interdisciplinarily, the CESS connects scientific knowledge, technology and partnerships with institutions and companies to generate positive impact, promote innovation and contribute to sustainable development in society.",
+    "learnMore": "Learn more ❯",
+    "aboutCards": {
+      "appliedResearchTitle": "Applied Research",
+      "appliedResearchText": "Evidence-based solutions for real challenges.",
+      "sustainabilityTitle": "Integrated Sustainability",
+      "sustainabilityText": "We integrate economic, environmental and social dimensions in everything we do.",
+      "teamTitle": "Multidisciplinary Team",
+      "teamText": "Professionals from different fields working collaboratively.",
+      "historyTitle": "Operating since 2016",
+      "historyText": "10 years of research and innovation experience with a positive impact."
+    },
+    "researchTitle": "Research Areas",
+    "researchText": "CESS has been engaged in applied research and technological development, with multidisciplinary teams where various areas of knowledge come together to achieve a common goal of creating a new solution or new discoveries at the knowledge frontier.",
+    "projectsTitle": "Projects",
+    "projectsText": "CESS has been developing research, innovation and extension projects, bringing together multidisciplinary teams to apply scientific and technological knowledge to solve real challenges. This integration of different knowledge areas enables the creation of innovative solutions with benefits for society and the environment.",
+    "partnersTitle": "Our Partners",
+    "partnersText": "CESS maintains a solid network of partners made up of educational and research institutions, companies, public agencies and civil society organizations. These collaborations are essential for the development of innovative projects, the production of scientific knowledge and the search for sustainable solutions to environmental and maritime challenges. Through the union of different skills and experiences, we strengthen our commitment to excellence, innovation and positive impact in society.",
+    "teamTitleSection": "Our Team",
+    "teamTextSection": "CESS has a multidisciplinary team composed of researchers, specialists and students working collaboratively on the development of innovative research and projects. The integration of different areas of knowledge allows the construction of sustainable solutions with positive impact for society.",
+    "contactSectionTitle": "Transforming research into sustainable solutions",
+    "contactSectionText": "Learn about our projects and discover how they can collaborate in research, technological development and innovation initiatives. For more information, please contact us.",
+    "contactButton": "Get in touch",
+    "workWithUsButton": "Work with us"
+  },
+  "aboutPage": {
+    "title": "CESS",
+    "description1": "The <bold>Center for Sustainable Systems Studies – CESS/UFF</bold> aims to develop studies, <bold>research projects and technological development</bold> on systems focused on <bold>sustainability</bold> in economic, environmental and social aspects.",
+    "description2": "Our OBJECTIVE is to <bold>identify opportunities</bold> in diverse areas of knowledge and economic activities with a focus on ensuring that the resources available today are also used by <bold>future generations</bold>, as well as <bold>generating value for society</bold>.",
+    "description3": "To achieve <bold>progress toward sustainability</bold>, it is necessary to maintain and improve the systems that serve human beings, as well as the <bold>well-being of the ecosystems</bold> involved in various <bold>ECONOMIC, SOCIAL and ENVIRONMENTAL</bold> activities.",
+    "cultureTitle": "Mission",
+    "visionTitle": "Vision",
+    "valuesTitle": "Values",
+    "cultureMissionText": "Develop research and innovative solutions that promote the sustainability of maritime and environmental systems, contributing to the well-being of society and future generations.",
+    "cultureVisionText": "Be a national and international reference in applied research and innovation for the sustainability of marine and coastal environments.",
+    "cultureValuesText": [
+      "Trust;",
+      "Integrity;",
+      "Results;",
+      "Ethics;",
+      "Respect;",
+      "Excellence;",
+      "Collaboration."
+    ],
+    "trajectoryTitle": "Our Trajectory",
+    "trajectoryText": "Since its creation, CESS has been consolidating its role as a center for applied research and innovation, bringing together specialists from different areas to develop solutions focused on sustainability, logistics, engineering and the environment. Throughout its trajectory, the center has strengthened partnerships with universities, companies and institutions, contributing to the generation of knowledge, training professionals and developing technologies with positive impact for society.",
+    "trajectoryItems": {
+      "createdIn": "Since 2016",
+      "createdInText": "CESS was founded as a center for applied research and innovation at the Federal Fluminense University.",
+      "multidisciplinaryTeam": "Multidisciplinary Team",
+      "multidisciplinaryTeamText": "It brings together experts in engineering, technology, sustainability and related fields.",
+      "appliedResearch": "Applied Research",
+      "appliedResearchText": "Focus on practical solutions for real sustainability and innovation challenges.",
+      "institutionalPartnerships": "Institutional Partnership",
+      "institutionalPartnershipsText": "Collaboration with universities, companies, and public institutions throughout Brazil."
+    },
+    "pillarsTitle": "Our Pillars",
+    "pillarsText": "CESS pillars reflect a commitment to excellence in research, technological innovation and sustainability. Our actions are guided by the integration between scientific knowledge, development of applied solutions and training of qualified professionals, promoting positive impacts for industry, the environment and society. Through multidisciplinary collaboration and continuous innovation, we transform complex challenges into opportunities for a more sustainable future.",
+    "coordinatorTitle": "Coordination",
+    "coordinatorText": "CESS coordinators lead research, innovation and technological development activities, promoting the integration of different areas of knowledge and strengthening the center's performance in projects of scientific, environmental and social relevance.",
+    "researchAppliedTitle": "Applied Research",
+    "researchAppliedText": "Evidence-based solutions for real challenges.",
+    "sustainabilityTitle": "Sustainability",
+    "sustainabilityText": "We promote responsible use of resources and preservation of ecosystems for the future.",
+    "innovationTitle": "Innovation",
+    "innovationText": "We develop creative and technological solutions to turn ideas into results.",
+    "socialImpactTitle": "Social Impact",
+    "socialImpactText": "We create value for society through projects with relevance and responsibility."
+  },
+  "projectsPage": {
+    "title": "Our Projects",
+    "projectLabel": "Project",
+    "yearLabel": "Year",
+    "partnersLabel": "Partners",
+    "searchPlaceholder": "Search projects...",
+    "searchButton": "Search",
+    "clearButton": "Clear",
+    "allButton": "All",
+    "moreButton": "See more",
+    "noResults": "No projects matching the requested criteria were found.",
+    "detailsButton": "See details ❯"
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "sectionText": "CESS has been developing research, innovation and extension projects, bringing together multidisciplinary teams to apply scientific and technological knowledge to solve real challenges. This integration of different knowledge areas enables the creation of innovative solutions with benefits for society and the environment.",
+    "detailsButton": "See details ❯",
+    "items": {
+      "PROJECT1": {
+        "title": "Assessment of Espírito Santo's Potential to Support Offshore Decommissioning and Sustainable Recycling of Platforms and Marine Structures",
+        "description": "Analyze and evaluate the potential, limitations, and opportunities of the State of Espírito Santo to support offshore decommissioning and the recycling of platforms, ships, and associated structures, providing FINDES with strategic insights for the development of industrial, institutional, and investment policies aligned with the energy and maritime markets, international best practices, and sustainability principles.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2026",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      },
+      "PROJECT2": {
+        "title": "Integrated Reverse Logistics and Sustainable Disposal Strategy for BECCS Asset Decommissioning",
+        "description": "Develop a technical and commercial study for the sustainable final disposal of materials resulting from the decommissioning of the BECCS well and plant, focusing on the reverse logistics chain, material reuse, and RFID technology to support inventory management and asset traceability.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2026",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      },
+      "PROJECT3": {
+        "title": "SGIMP",
+        "description": "A platform developed to integrate and optimize the management of materials, assets, and operational processes. Using RFID technology, a hierarchical structure, and intelligent controls, the system provides real-time visibility, traceability, and compliance.",
+        "category": "Logistics and Transportation",
+        "status": "In Progress",
+        "year": "2026",
+        "overview": "Short project overview.",
+        "objective": "Develop an integrated digital platform for asset lifecycle assessment based on RFID technology in a web environment, enabling the structuring, tracking, and updating of the Material Inventory while integrating maintenance, personnel access, documentation, and logistics information.",
+        "methodology": "Technical assessment, IoT module development and integration, pilot implementation, and results evaluation.",
+        "results": "Automation of material inventory and inspection and maintenance processes, increasing data reliability, reducing uncertainties, and ensuring continuous material traceability throughout the asset lifecycle."
+      },
+      "PROJECT4": {
+        "title": "Technical and Scientific Support for the Selection of Recycling Facilities to Support the Decommissioning of the P-65 Platform for Trident Energy",
+        "description": "Develop and implement an integrated technical and scientific support solution for the planning, technical assistance, and operational monitoring of the P-65 platform decommissioning, ensuring the proper selection of suppliers, compliance with legal, environmental, and engineering requirements, and the safe and efficient execution of asset recycling activities.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2026",
+        "overview": "Short project overview.",
+        "objective": "Develop an integrated digital platform for asset lifecycle assessment based on RFID technology in a web environment, enabling the structuring, tracking, and updating of the Material Inventory while integrating maintenance, personnel access, documentation, and logistics information.",
+        "methodology": "Technical assessment, IoT module development and integration, pilot implementation, and results evaluation.",
+        "results": "Automation of material inventory and inspection and maintenance processes, increasing data reliability, reducing uncertainties, and ensuring continuous material traceability throughout the asset lifecycle."
+      },
+      "PROJECT5": {
+        "title": "Development of Tools for Intrusive Remote Operations on Pipelines (Especially Subsea Pipelines)",
+        "description": "Develop specialized tools for the G.I.R.I.N.O. robot and implement modifications and upgrades to enable the use of these tools in the inspection, maintenance, repair, and recovery of operational subsea pipelines, as well as offshore platform decommissioning operations.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2026",
+        "overview": "Short project overview.",
+        "objective": "Develop an integrated digital platform for asset lifecycle assessment based on RFID technology in a web environment, enabling the structuring, tracking, and updating of the Material Inventory while integrating maintenance, personnel access, documentation, and logistics information.",
+        "methodology": "Technical assessment, IoT module development and integration, pilot implementation, and results evaluation.",
+        "results": "Automation of material inventory and inspection and maintenance processes, increasing data reliability, reducing uncertainties, and ensuring continuous material traceability throughout the asset lifecycle."
+      },
+      "PROJECT6": {
+        "title": "Research, Development, and Innovation (R&D&I) Project on Facility Decommissioning, Ship and Platform Recycling, Environmental Sustainability, and Advanced Decision Support Technologies",
+        "description": "Develop methodologies, computational models, experimental systems, and advanced technical and scientific studies, promoting academic advancement, the training of qualified professionals, and the generation of knowledge applicable to industry.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2026",
+        "overview": "Short project overview.",
+        "objective": "Develop an integrated digital platform for asset lifecycle assessment based on RFID technology in a web environment, enabling the structuring, tracking, and updating of the Material Inventory while integrating maintenance, personnel access, documentation, and logistics information.",
+        "methodology": "Technical assessment, IoT module development and integration, pilot implementation, and results evaluation.",
+        "results": "Automation of material inventory and inspection and maintenance processes, increasing data reliability, reducing uncertainties, and ensuring continuous material traceability throughout the asset lifecycle."
+      },
+      "PROJECT7": {
+        "title": "End-of-Storage Study: Perspectives for the Decommissioning of a Stratigraphic Well in the FS BECCS Value Chain",
+        "description": "Develop a decommissioning plan for wells dedicated to geological CO₂ storage within the FS BECCS project, aligned with ANP requirements and national and international best practices, considering subsurface characteristics, operational risks, and the Brazilian regulatory framework.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2025",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      },
+      "PROJECT8": {
+        "title": "Study of Port Infrastructure for Recycling in the Context of Offshore Decommissioning in Sergipe",
+        "description": "Assess the feasibility of Sergipe's port infrastructure to support offshore decommissioning activities by identifying local capabilities, proposing infrastructure improvements, and providing training for public managers.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2025",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      },
+      "PROJECT9": {
+        "title": "Process for Mitigating Moisture Absorption and Reducing Windborne Iron Ore Emissions",
+        "description": "Evaluate and compare the performance of different hydrophobic polymers in organic solvents to reduce iron ore emissions from transport wagons by creating a protective polymer film on the ore surface using airbrushing techniques. The process aims to minimize moisture absorption and suppress particulate emissions, with validation through wind tunnel testing and water and vapor absorption monitoring using mass difference analysis.",
+        "category": "Logistics and Transportation",
+        "status": "In Progress",
+        "year": "2025",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      },
+      "PROJECT10": {
+        "title": "Technical Support for the Conceptual Design and Strategic Plan for Establishing a Ship and Platform Recycling Facility at Barra do Furado Terminal (RJ)",
+        "description": "Develop the conceptual design and provide technical support for the implementation of a ship and platform recycling facility at Barra do Furado Terminal, considering regulatory, technical, environmental, operational, and strategic aspects.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2025",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      },
+      "PROJECT11": {
+        "title": "Lean Thinking Method for Modeling the Cleaning and Dismantling of a Semi-Submersible Platform (SS)",
+        "description": "Develop a structured model for the dismantling process aimed at the sustainable recycling of oil and gas facilities, optimizing operational, economic, environmental, and social performance in Brazil. The model will be validated through a pilot project in a Brazilian shipyard or port facility based on the Sustainable Development Goals (SDGs).",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2024",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      },
+      "PROJECT12": {
+        "title": "Conceptual Design for an International Passenger Terminal at the Port of Belém with Waterway Access and Berthing Infrastructure Compatible with Cruise Ships for COP30",
+        "description": "Develop infrastructure alternatives for berthing facilities and the concept of an International Passenger Terminal at the Port of Belém, including an assessment of cruise ship berthing capacity at the Outeiro Terminal to meet COP30 demands. The project also includes technical studies to support implementation and operation, as well as knowledge transfer and training for port management and operations.",
+        "category": "Offshore Decommissioning",
+        "status": "In Progress",
+        "year": "2024",
+        "overview": "Project overview.",
+        "objective": "Project objectives",
+        "methodology": "Process methodology",
+        "results": "Project results"
+      }
+    }
+  },
+  "research": {
+    "title": "Research Areas",
+    "text": "CESS has been engaged in applied research and technological development, with multidisciplinary teams where various areas of knowledge come together to achieve a common goal of creating a new solution or new discoveries at the knowledge frontier.",
+    "ctaMore": "Learn more ❯",
+    "items": {
+      "offshoreDecommissioning": {
+        "title": "Offshore Decommissioning",
+        "description": "Studies on the offshore decommissioning logistics chain, including NORM removal and treatment."
+      },
+      "shipRecycling": {
+        "title": "Ship and Offshore Platform Recycling",
+        "description": "Analysis of reverse logistics and recycling processes for vessels, waste and recovered materials."
+      },
+      "hazardousMaterialsAndNorm": {
+        "title": "Hazardous Materials and NORM Management",
+        "description": "Development of solutions for the identification, characterization, handling and safe disposal of hazardous materials and naturally occurring radioactive material (NORM), reducing environmental and occupational risks."
+      },
+      "oreMoistureReduction": {
+        "title": "Ore Moisture Reduction",
+        "description": "Application of techniques to reduce and monitor moisture in iron ores."
+      },
+      "digitalTechnologiesAndTraceability": {
+        "title": "Digital Technologies and Traceability",
+        "description": "Application of digital technologies to monitor materials, equipment and processes throughout their life cycle, improving operational transparency, safety and efficiency."
+      },
+      "sustainabilityAndCircularEconomy": {
+        "title": "Sustainability and Circular Economy",
+        "description": "Development of strategies to reduce environmental impacts, optimize resource use and promote the reuse, recovery and recycling of materials."
+      },
+      "roboticAutomationAndAutonomousSystems": {
+        "title": "Robotic Automation and Autonomous Systems",
+        "description": "Development and application of robotic, automated and autonomous solutions for complex, repetitive or high-risk operations, increasing safety, precision and productivity."
+      },
+      "systemsEngineeringAndManagement": {
+        "title": "Systems Engineering and Management",
+        "description": "Study and development of methods to plan, integrate and manage complex systems throughout their life cycle, supporting decisions, reducing risks and improving operational performance."
+      },
+      "biofoulingImpacts": {
+        "title": "Biofouling impacts on marine structures",
+        "description": "Development of environmental cleaning and mitigation techniques applied to offshore decommissioning. Application of artificial intelligence and machine learning for biofouling identification."
+      },
+      "transportLogistics": {
+        "title": "Logistics and transport",
+        "description": "Studies of maritime, river and land transport modes with computational simulation and operational optimization."
+      },
+      "portLogistics": {
+        "title": "Port logistics",
+        "description": "Development of models and systems for simulation, management and control of port operations."
+      },
+      "humanitarianLogistics": {
+        "title": "Humanitarian logistics",
+        "description": "Solutions for rescue and disaster response using containers as temporary and permanent structures."
+      },
+      "transportEnvironmentalImpacts": {
+        "title": "Environmental impacts of transport",
+        "description": "Research on cold ironing, ballast water, vessel waste and reduction of atmospheric emissions."
+      },
+      "HazardousMaterials": {
+        "title": "Hazardous Materials",
+        "description": "Management of materials originating from platforms and ships, evaluation of Hazardous Materials Inventory data, and reduction of the toxicity of these materials through vitrification processes."
+      }
+    }
+  },
+  "researchPage": {
+    "quantitative": {
+      "areas": "Strategic areas",
+      "researchers": "Researchers",
+      "ongoingProjects": "Ongoing and completed projects",
+      "publications": "Publications"
+    },
+    "impactTitle": "Impact that creates value",
+    "impactText": "At CESS, research goes beyond knowledge production. Our studies are directed toward creating solutions capable of generating positive impact, supporting decision-making, driving innovation and promoting sustainable development. In this way, we contribute to the construction of more efficient, resilient systems aligned with the needs of society and the environment.",
+    "approachTitle": "Our approach",
+    "approachText": "CESS adopts an integrated approach that combines scientific research, technological development and practical application, focusing on generating solutions for real challenges in the maritime, industrial and environmental sectors. The goal is to transform academic knowledge into applied results with impact. \n \n Projects are developed interdisciplinarily, involving areas such as engineering, data science, management and sustainability. This combination makes it possible to address complex problems like offshore decommissioning, port logistics and material recycling more efficiently and innovatively. \n \n The center also strengthens collaboration with institutions and companies, promoting the connection between university and society. All actions are guided by principles of sustainability, safety and social responsibility, seeking a balance between efficiency, innovation and reduction of environmental impact.",
+    "researchSectionTitle": "Our Research Areas",
+    "researchSectionText": "We work on strategic themes for sustainable development and the naval sector.",
+    "impactCards": {
+      "sustainableSolutions": "Sustainable Solutions",
+      "sustainableSolutionsText": "We develop technologies that reduce impacts and promote efficiency.",
+      "talentTraining": "Talent Training",
+      "talentTrainingText": "We train professionals and students for future challenges.",
+      "scientificProduction": "Scientific Production",
+      "scientificProductionText": "We generate relevant knowledge with national and international impact.",
+      "socialImpact": "Social Impact",
+      "socialImpactText": "We contribute to quality of life and the development of society."
+    },
+    "publicationsTitle": "Publications",
+    "publicationsText": "Check out our published articles.",
+    "publications": {
+      "id1": {
+        "title": "Identification of the risks associated with the application of polymer coatings in the rail transport of iron ore",
+        "description": "Brazil, a major iron ore producer, primarily uses rail transport, which is associated with dust emissions from wind drift. These particles impact air quality, public health, and generate economic losses in various sectors. As a mitigation method, polymeric solutions stand out, forming a protective film over the cargo and reducing dust dispersion. However, their effectiveness can vary due to technical, climatic, and operational factors.",
+        "year": "2025",
+        "authors": "Bárbara Louise Lemos Drumond Silva, Henrique Rocha, Letícia Vitorazi, Newton Narciso Pereira"
+      },
+      "id2": {
+        "title": "Management of hazardous solid materials in vessel decommissioning: environmental impacts and recycling strategies",
+        "description": "Upon reaching the end of their useful life, vessels and offshore platforms are destined for decommissioning. The hazardous materials that are part of the vessels' structure emerge as points of great concern due to the complexity of their chemical nature, making them a significant challenge for naval recycling, the health of ecosystems, and human life. In this context, this work characterizes solid hazardous materials in terms of their occurrence on vessels, the environmental and health impacts resulting from their handling, and emerging practices for their management through an exploratory bibliographic review. The results suggest the need to comply with recycling regulations to ensure the environmentally sound final disposal of these materials.",
+        "year": "2025",
+        "authors": "Denise de Castro Bertagnolli, Eduarda Campos Martins, José Mauro Moraes Juníor, Juliana Rodrigues Lima dos Santos, Maria Eduarda Aguiar Mariano, Milene França, Newton Narciso Pereira"
+      },
+      "id3": {
+        "title": "Proposal for a circular economy in Brazil for furniture items removed from ships",
+        "description": "Ship recycling is an essential practice for sustainable development, as it reduces environmental and operational risks and promotes the circular economy by reusing materials from end-of-life vessels. This study analyzes the social reuse of furniture removed from ships in Brazil, using a qualitative case study approach. 198 items were selected from a floating platform in Espírito Santo for potential donation. The destinations considered include social institutions such as NGOs, churches, nursing homes, daycare centers, and schools, taking into account needs, location, costs, and strategic aspects of the donating company.",
+        "year": "2025",
+        "authors": "Camila Aparecida Maciel da Silveira, Newton Narciso Pereira, Thales Pamplona Barroso Meireles, Leilane Louzada Lima, Bárbara Louise Lemos Drumond Silva, Felipe Ferreira Lacerda"
+      },
+      "id4": {
+        "title": "Management of organic compounds present in flame retardants and refrigerants in ship recycling",
+        "description": "The decommissioning of vessels and offshore platforms requires recycling in appropriate facilities due to the presence of hazardous substances such as PFOS, PCBs, PBBs, PBDEs, SCCPs, and ODSs, which can cause environmental and human health impacts due to their persistence and toxicity. This study analyzes the occurrence of these compounds in ships, especially flame retardants and refrigerants, through a literature review. It concludes that the safe management of these materials depends on identification via a Hazardous Materials Inventory (HMI), segregation of persistent organic pollutants, and control of ozone-depleting substances, ensuring their proper disposal and reducing environmental risks.",
+        "year": "2025",
+        "authors": "Juliana Rodrigues Lima dos Santos, Eduarda Campos Martins, Giovana da Silva Joaquim, Lorena Barreto Braz, Denise de Castro Bertagnolli, Newton Narciso Pereira"
+      },
+      "id5": {
+        "title": "Management of naturally occurring radioactive materials in the oil and gas industry: a SWOT matrix-based analysis",
+        "description": "This work addresses the management of Naturally Occurring Radioactive Materials (NORMs) generated in the oil and gas industry, highlighting the importance of their proper management for the protection of ecosystems and human health. The study aims to analyze this management in Brazil through the construction of a SWOT matrix, identifying strengths, weaknesses, opportunities, and threats, based on a qualitative and exploratory bibliographic survey. The results highlight strategies and alternatives for waste treatment, with vitrification as a promising solution. It is observed that the main challenges are related to the lack of appropriate sites for the final disposal of waste, despite the existence of specific national regulations. It is concluded that the effective management of NORMs requires solid regulatory frameworks, adequate infrastructure, technical controls, and greater awareness, and that the development of public policies and research focused on sustainable solutions is fundamental in the face of the increasing generation of these wastes in the oil and gas sector.",
+        "year": "2025",
+        "authors": "Misael Santini de Freitas, Maria Eduarda Aguiar Mariano, Camila Aparecida Maciel da Silveira, Denise de Castro Bertagnolli, Guilherme Coltri Peres Ramos, Newton Narciso Pereira"
+      },
+      "id6": {
+        "title": "Potential for generating carbon credits through the recycling of large vessels in Brazil",
+        "description": "This study analyzes the potential for carbon credit generation in the recycling of the FPSO Cidade de Niterói, comparing two scenarios: recycling within Brazil and exporting the unit to Denmark. Greenhouse gas (GHG) emissions associated with maritime transport and emissions avoided by steel recycling were estimated, considering that each ton of recycled scrap metal avoids the emission of 1.5 tCO₂eq compared to primary production. The results indicate that recycling in Brazil can reduce approximately 2,420 tCO₂eq in transport emissions and avoid about 56,400 tCO₂eq through the reuse of approximately 37,000 tons of steel, totaling a potential of 58,820 carbon credits. The estimated value of these credits in the international voluntary market is approximately US$ 384,000. It is concluded that internalizing offshore unit recycling in Brazil brings environmental, economic, and strategic benefits, contributing to the circular economy, reducing the carbon footprint, and strengthening the national steelmaking chain, in line with decarbonization goals and the transition to a low-carbon steel industry.",
+        "year": "2025",
+        "authors": "José Mauro Moraes Junior, Maria Eduarda Schumann, Camila Aguiar Diniz, Camila Aparecida Maciel da Silveira, Newton Narciso Pereira, Denise de Castro Bertagnolli"
+      },
+      "id7": {
+        "title": "Recycling of military vessels: a survey of international practices",
+        "description": "This study analyzes the potential for carbon credit generation in the recycling of the FPSO Cidade de Niterói, comparing two scenarios: recycling within Brazil and exporting the unit to Denmark. Greenhouse gas (GHG) emissions associated with maritime transport and emissions avoided by steel recycling were estimated, considering that each ton of recycled scrap metal avoids the emission of 1.5 tCO₂eq compared to primary production. The results indicate that recycling in Brazil can reduce approximately 2,420 tCO₂eq in transport emissions and avoid about 56,400 tCO₂eq through the reuse of approximately 37,000 tons of steel, totaling a potential of 58,820 carbon credits. The estimated value of these credits in the international voluntary market is approximately US$ 384,000. It is concluded that internalizing offshore unit recycling in Brazil brings environmental, economic, and strategic benefits, contributing to the circular economy, reducing the carbon footprint, and strengthening the national steelmaking chain, in line with decarbonization goals and the transition to a low-carbon steel industry.",
+        "year": "2025",
+        "authors": "José Mauro Moraes Junior, Maria Eduarda Schumann, Camila Aguiar Diniz, Camila Aparecida Maciel da Silveira, Newton Narciso Pereira, Denise de Castro Bertagnolli"
+      },
+      "id8": {
+        "title": "The impacts of ratifying the Hong Kong Convention on the disposal of waste from ship dismantling",
+        "description": "Ships and offshore platforms must be recycled in appropriate facilities at the end of their useful life; however, most of the world's dismantling still occurs in South Asia due to lower costs and less stringent environmental and labor regulations. This study analyzes this scenario through qualitative research based on reports from the NGO Shipbreaking Platform (2012–2025), using Power BI to evaluate ship disposal indicators. The results show that, before the entry into force of the Hong Kong International Convention (HKC) in 2025, the flow of vessels to the region remained practically constant, indicating that the convention, by itself, may not be sufficient to change this pattern. It is concluded that new indicators, greater international oversight, and complementary measures are needed to promote safer and more sustainable ship recycling.",
+        "year": "2025",
+        "authors": "Thales Pamplona Barroso Meireles, Giovana da Silva Joaquim, Juliana Rodrigues Lima dos Santos, Vitor dos Santos Ortiz, Laís Souza da Silveira, Newton Narciso Pereira"
+      },
+      "id9": {
+        "title": "Application of Building Information Modeling (BIM) in the integrated management of HSE during the recycling of offshore platforms.",
+        "description": "The aging of offshore units has intensified decommissioning and recycling activities in the oil and gas industry, making it essential to adopt methods that guarantee the traceability and integrity of information throughout the entire life cycle of these facilities. In Brazil, the growing demand for decommissioning highlights the need for solutions that promote safety, efficiency, and sustainability in the disposal of deactivated structures. In this context, data digitization and the application of Building Information Modeling (BIM) methodology stand out as strategies to integrate technical information, accurately represent the real state of the units, and support decisions during recycling, contributing to more controlled, traceable, and environmentally responsible processes.",
+        "year": "2025",
+        "authors": "Mathues Rodrigues de Sá da Silva Capella, Roger Matsumoto Moreira, Newton Narciso Pereira"
+      },
+      "id10": {
+        "title": "Performance of bubble curtain against marine biofouling in the Port of Açu (RJ)",
+        "description": "Biofouling, characterized by the unwanted accumulation of organisms on submerged surfaces, represents a significant challenge for various sectors, including maritime transport, aquaculture, and the energy industry. This phenomenon increases hydrodynamic drag on ship hulls, resulting in higher fuel consumption. Several techniques are used to combat biofouling. Among them are traditional methods, such as manual removal and high-pressure jetting, which are effective on a small scale but require intensive labor, are costly, and are often harmful to the environment, and antifouling paints, which, although effective, generate environmental concerns due to the use of biocides such as tributyltin (TBT), banned in 2008, and whose substitutes still have uncertain efficacy and impacts. In this context, the search for more effective and sustainable alternative methods is growing, among which bubble curtains and aeration flows stand out, capable of creating unfavorable conditions for the settlement of fouling organisms. This study evaluated the application of continuous bubble curtains to suppress biofouling on experimental plates (EPs) installed in tropical waters at Porto do Açu, Rio de Janeiro, Brazil.",
+        "year": "2025",
+        "authors": "Bárbara Louise Lemos Drummons Silva, rafael de Senna Assis, Allan de Oliveira Alves Alberice, Rodrigo Soares Pessanha D'Almeida, Newton Narciso Pereira"
+      },
+      "id11": {
+        "title": "Recycling of ships and offshore platforms: a review of cutting technologies and their applications in the global context",
+        "description": "This work critically analyzes cutting technologies applied in the dismantling of ships and offshore platforms, comparing their efficiency, environmental impacts, and occupational risks. The methodology combines a literature review in databases such as Scopus and Web of Science with analysis of industrial data from websites. The results show that sustainable methods, such as water jet cutting, outperform traditional techniques, such as oxy-gas cutting, in terms of safety and sustainability, especially in dry docks. It concludes that Brazil, with its water and energy potential, can lead the adoption of sustainable technologies during platform recycling, aligning productivity with the circular economy.",
+        "year": "2025",
+        "authors": "José Mauro Moraes Junior, Fernanda Santos Augusto, Bruna Sartes Barbosa, Denise de Castro Bertagnolli, Newton Narciso Pereira, Milene França, Carlos Alexandre Alves Vasconcellos"
+      },
+      "id12": {
+        "title": "Occurrence of NORM in FPSO oil production units: impacts and decision-making factors for recycling destination after decommissioning",
+        "description": "The Brazilian oil and gas industry is experiencing a growing demand for the decommissioning of offshore units, driven by the aging of production assets and increasing investments in the sector. This study examines the economic, environmental, technical, and safety challenges associated with FPSO decommissioning, with a particular focus on the management of Naturally Occurring Radioactive Materials (NORM). Although international regulations provide guidelines for safe and environmentally sound ship recycling, the limited capacity of Brazilian shipyards to process NORM-contaminated FPSOs often requires these units to be exported, increasing costs and operational uncertainties. The study concludes that expanding domestic infrastructure and improving waste processing technologies are essential to ensure the safe, sustainable, and efficient decommissioning of offshore installations in Brazil.",
+        "year": "2025",
+        "authors": "Guilherme Coltri Peres Ramos, Newton Narciso Pereira"
+      },
+      "id13": {
+        "title": "Vitrification of hazardous wastes from ship recycling: circular economy solutions for asbestos and synthetic vitreous fibers",
+        "description": "This study investigates the recycling of hazardous materials generated during ship dismantling, focusing on synthetic vitreous fibers (SVFs) and asbestos. It proposes the incorporation of these materials into a glassy matrix to produce safe, reusable co-products using vitrification with niobium pentoxide (Nb₂O₅) to reduce melting temperatures. Analyses of samples collected from offshore vessels and platforms in Brazil confirmed the presence of SVFs, while asbestos was not detected. The resulting glass materials exhibited an amorphous structure and appropriate thermal properties, demonstrating that hazardous waste can be successfully transformed into value-added products, supporting safer ship recycling practices and advancing the circular economy.",
+        "year": "2025",
+        "authors": "Newton Narciso Pereira, Denise de Castro Bertagnolli, Ladário da Silva, Eliel Eleutério Faria, José Mauro Moraes Junior, Munique Eva Paiva de Araujo de Monteiro Barros, Tainara Alves Miranda, Eduardo de Oliveira Lima, Vitor Duarte da Silva Almeida"
+      },
+      "id14": {
+        "title": "Mapping sustainable practices in ship recycling",
+        "description": "This study examines the ship recycling industry, emphasizing the increasing demand for dismantling end-of-life vessels, particularly in developing countries. Using a qualitative and exploratory approach based on a literature review, the research identifies best practices for the ship dismantling process. The findings highlight key challenges related to management, environmental protection, and occupational health and safety, including poor communication among stakeholders, water pollution, and workplace injuries. The study recommends improving stakeholder communication, adopting more sustainable technologies, and strengthening worker training and the use of personal protective equipment. It concludes that implementing safer and more sustainable dismantling and recycling practices is essential to support the future growth and sustainability of the ship recycling industry.",
+        "year": "2025",
+        "authors": "Camilla Aparecida Maciel da Silveira, Denise de Castro Bertagnolli, Newton Narciso Pereira, Prisila da Cunha Jacomé Vidal, José Augusto de Oliveira"
+      },
+      "id15": {
+        "title": "Ship recycling as a strategy for sustainability and economic development in the Brazilian maritime sector, focusing on the implementation of a unit in the Port of Açu",
+        "description": "Decommissioning in the oil and gas sector encompasses the permanent deactivation of facilities, well abandonment, structure removal, proper disposal of materials, and environmental remediation. Brazil ranks third globally in decommissioning potential, with estimated investments of R$ 25 billion, mainly concentrated in the Campos Basin. By 2029, Petrobras plans to decommission several offshore units, reinforcing the strategic nature of this activity for the shipbuilding industry, with the potential to generate jobs, promote technological innovation, and boost sustainable recycling and proper waste management. However, most of the world's vessel recycling still occurs in South Asian countries, highlighting the need to expand national capacity for the sustainable processing of these structures.",
+        "year": "2025",
+        "authors": "Caroline Alves Gonzaga, Newton Narciso Pereira, Camila Aparecida Maciel da Silveira"
+      },
+      "id16": {
+        "title": "Protocol for selecting personal protective equipment (PPE) for the recycling of ships and offshore platforms.",
+        "description": "The recycling of ships and offshore platforms involves the recovery of materials and components at the end of the structures' useful life, a complex activity that presents occupational, environmental, and operational risks. The proper adoption of personal protective equipment (PPE), coupled with compliance with national and international standards, such as the Hong Kong Convention and European Regulation 1257/2013, is fundamental to ensuring worker safety and the sustainability of the process. Furthermore, hazardous materials management, environmental protection, and technical training are essential factors for safe and efficient recycling. Given the high investments planned for decommissioning projects in Brazil, strengthening the national capacity to carry out these operations sustainably becomes strategic for the development of the industry.",
+        "year": "2025",
+        "authors": "Cássia Andréa Ruotolo Morano, Newton Narciso Pereira"
+      },
+      "id17": {
+        "title": "Occurrence of NORM in FPSO-type oil production units: impacts and decision factors for recycling destination after decommissioning",
+        "description": "The Brazilian oil and gas industry is facing increasing decommissioning activities due to the aging of offshore production units and planned investments in the sector. This study analyzes the economic, environmental, technical, and safety aspects of platform decommissioning, with a particular focus on the impact of Naturally Occurring Radioactive Materials (NORM) on the recycling of offshore units. Although international regulations promote safe and environmentally sound ship recycling, the limited capacity of Brazilian facilities to manage NORM-contaminated structures and the absence of specific national legislation present significant challenges. The study evaluates potential recycling destinations, the capacity of shipyards to meet future demand, and the sustainability of available recycling facilities, highlighting the need to strengthen Brazil’s infrastructure and regulatory framework for the safe and sustainable management of decommissioned offshore platforms.",
+        "year": "2024",
+        "authors": "Guilherme Coltri Peres Ramos, Newton Narciso Pereira"
+      },
+      "id18": {
+        "title": "Brazil's role in the naval recycling industry: an analysis of regulatory complexities and possible solutions",
+        "description": "This study examines the regulatory challenges facing the development of green ship recycling in Brazil amid the expected increase in offshore platform decommissioning. Based on a bibliographic and legal review, the research highlights that the absence of specific national regulations and Brazil’s non-adherence to key international conventions create legal uncertainties that discourage investment in the sector. In particular, the prohibition on importing hazardous waste under the Basel Convention may restrict the import of end-of-life vessels for recycling, since these materials are also required to be inventoried under the Hong Kong Convention. The study concludes that establishing a clear regulatory framework, either through national legislation or adherence to international standards, is essential to enable sustainable ship recycling and strengthen Brazil’s competitiveness in the global market.",
+        "year": "2024",
+        "authors": "Thales Pamplona Barrosos Meireles, Denise de Castro Betagnolli, Priscila da Cunha Jacomé Vidal, Newton Narciso Pereira"
+      },
+      "id19": {
+        "title": "Carbon Credits and Their Potential to Leverage the Offshore Asset Decommissioning Industry, Aiming at Vessel Recycling in Brazil",
+        "description": "This study investigates the relationship between the recycling of decommissioned offshore platforms and the generation of carbon credits in the Brazilian context. It highlights that ship recycling promotes steel reuse, contributing to the reduction of greenhouse gas emissions and supporting the production of low-carbon steel. Through a comparative analysis of recycling the P-32 platform in Brazil versus exporting it for recycling abroad, the study demonstrates that domestic recycling can reduce emissions associated with maritime transportation while increasing the environmental and economic benefits of the operation. The findings indicate that integrating decommissioning, ship recycling, and carbon credit mechanisms represents a valuable opportunity to promote sustainable practices and support the decarbonization goals of the oil and gas industry.",
+        "year": "2024",
+        "authors": "Newton Narciso Pereira, André Gabriel Sochacsewski, Guilherme Coltri Peres Ramos, José Mauro Moraes Junior, Guilherme Ciríaco Ribeiro"
+      }
+    },
+    "publicationbutton": "See More "
+  },
+  "team": {
+    "categories": {
+      "coordination": "Coordination",
+      "professors": "Professors",
+      "researchers": "Researchers",
+      "support": "Specialized Support",
+      "scholarshipHolders": "Scholarship Holders"
+    },
+    "positions": {
+      "generalCoordinator": "General Coordinator",
+      "scientificCoordinator": "Scientific Coordinator",
+      "researcher": "Researcher"
+    },
+    "roles": {
+      "engineeringProduction": "Production Engineering",
+      "navalOceanEngineering": "Naval and Ocean Engineering",
+      "chemistryHazmat": "Chemistry and Hazardous Materials (HAZMAT)",
+      "metallurgicalMaterialsEngineering": "Metallurgical and Materials Engineering",
+      "mechanicalEngineering": "Mechanical Engineering",
+      "occupationalSafety": "Occupational Safety Engineering",
+      "electricalEngineering": "Electrical Engineering",
+      "softwareEngineering": "Software Engineering",
+      "computerScience": "Computer Science",
+      "informationSystems": "Information Systems",
+      "logistics": "Logistics",
+      "architectureUrbanism": "Architecture and Urbanism",
+      "civilEngineering": "Civil Engineering",
+      "appliedMathematics": "Applied Mathematics",
+      "managementSystems": "Management Systems",
+      "transportEngineering": "Transportation Engineering",
+      "chemistry": "Chemistry",
+      "physics": "Physics",
+      "metallurgicalEngineering": "Metallurgical Engineering",
+      "navalEngineering": "Naval Engineering",
+      "sociologyLaw": "Sociology and Law",
+      "chemicalEngineering": "Chemical Engineering",
+      "chemicalBiochemicalProcessEngineering": "Chemical and Biochemical Process Engineering",
+      "languages": "Languages",
+      "biologicalSciences": "Biological Sciences",
+      "radioprotection": "Radiation Protection",
+      "dosimetry": "Dosimetry",
+      "oceanology": "Oceanology",
+      "aquaticBiology": "Biology in Continental Aquatic Environments",
+      "industrialAssembly": "Industrial Assembly",
+      "administration": "Business Administration",
+      "electricalElectronicEngineering": "Electrical/Electronic Engineering",
+      "technologyDevelopment": "Technology Development",
+      "constitutionalLaw": "Constitutional Law",
+      "petroleumEngineering": "Petroleum Engineering",
+      "materialsEngineering": "Materials Engineering",
+      "RH": "Human Resources",
+      "design": "Design"
+    }
+  },
+  "teamPage": {
+    "title": "Our Team",
+    "description": "We work collaboratively and interdisciplinarily to generate applied knowledge, train talent and develop sustainable solutions for society’s challenges.",
+    "characteristics": {
+      "coordination": "Coordination",
+      "researchers": "Researchers",
+      "support": "Specialized support",
+      "students": "Students",
+      "collaborators": "Collaborators"
+    },
+    "characteristicsText": {
+      "coordination": "Strategic leadership and management of research and innovation activities.",
+      "researchers": "Professionals with broad experience in different areas of knowledge.",
+      "students": "Practical and academic training focused on research and impact.",
+      "collaborators": "Technical, administrative support and institutional partners."
+    },
+    "categories": {
+      "coordination": "Coordination",
+      "professors": "Professors",
+      "researchers": "Researchers",
+      "scholarshipHolders": "Scholarship holders"
+    },
+    "lattesButton": "View Lattes CV ",
+    "backButton": "Meet our members ❯",
+    "formerMembers": "Meet our former members ❯"
+  },
+  "exMembersPage": {
+    "title": "Former Members",
+    "text": "CESS recognizes and thanks the contributions of all researchers, professors, scholarship holders and collaborators who have been part of its trajectory. Their work helped build the knowledge and innovation foundation that drives our activities today.",
+    "backButton": "❮ Back to current team"
+  },
+  "modal": {
+    "close": "Close modal"
+  },
+  "detailsPage": {
+    "backButton": "❮ Back to Projects",
+    "overviewTitle": "Overview",
+    "objectiveTitle": "Objective",
+    "methodologyTitle": "Methodology",
+    "resultsTitle": "Expected Results",
+    "highlightsTitle": "Project Highlights",
+    "impactsTitle": "Project Impacts",
+    "galleryTitle": "Gallery",
+    "imageAlt": "Image",
+    "download": "Documents",
+    "notFound": "Project not found",
+    "notFoundText": "The requested project is not available.",
+    "openImage": "Open image",
+    "imagePreview": "Image preview"
+  },
+  "impacts": {
+    "PROJECT1": {
+      "0": {
+        "title": "Environments",
+        "description": "Reducing environmental impacts and complying with international standards for safe recycling."
+      },
+      "1": {
+        "title": "Economic",
+        "description": "Cost reduction, reduced rework, and reduced risks associated with delays, penalties, and environmental liabilities."
+      },
+      "2": {
+        "title": "Social",
+        "description": "Reducing worker exposure to hazardous materials and critical areas, contributing to improved health and safety conditions."
+      }
+    },
+    "PROJECT2": {
+      "0": {
+        "title": "Marine conservation",
+        "description": "Support for biodiversity protection and environmental management."
+      },
+      "1": {
+        "title": "Sustainable use",
+        "description": "Improved conditions for responsible use of marine resources."
+      }
+    },
+    "PROJECT3": {
+      "0": {
+        "title": "Traceability",
+        "description": "Greater reliability and continuous tracking of materials throughout the asset life cycle."
+      },
+      "1": {
+        "title": "Operational efficiency",
+        "description": "Automation of inventory, inspection and maintenance processes with less manual rework."
+      }
+    },
+    "PROJECT4": {
+      "0": {
+        "title": "Marine conservation",
+        "description": "Support for biodiversity protection and environmental management."
+      },
+      "1": {
+        "title": "Sustainable use",
+        "description": "Improved conditions for responsible use of marine resources."
+      }
+    },
+    "PROJECT5": {
+      "0": {
+        "title": "Marine conservation",
+        "description": "Support for biodiversity protection and environmental management."
+      },
+      "1": {
+        "title": "Sustainable use",
+        "description": "Improved conditions for responsible use of marine resources."
+      }
+    },
+    "PROJECT6": {
+      "0": {
+        "title": "Research and innovation",
+        "description": "Generation of technical and scientific knowledge applicable to decommissioning and recycling."
+      },
+      "1": {
+        "title": "Decision support",
+        "description": "Development of methods and technologies that improve decisions throughout the asset life cycle."
+      }
+    },
+    "PROJECT7": {
+      "0": {
+        "title": "Regulatory compliance",
+        "description": "Support for decommissioning planning aligned with ANP requirements and recognized industry practices."
+      },
+      "1": {
+        "title": "Risk management",
+        "description": "Improved assessment of operational and subsurface risks for BECCS well closure."
+      }
+    },
+    "PROJECT8": {
+      "0": {
+        "title": "Port infrastructure",
+        "description": "Assessment of capacity and required adaptations for offshore decommissioning operations."
+      },
+      "1": {
+        "title": "Regional development",
+        "description": "Applied knowledge and training for public managers involved in recycling and port logistics decisions."
+      }
+    },
+    "PROJECT9": {
+      "0": {
+        "title": "Logistics efficiency",
+        "description": "Reduced moisture absorption and losses associated with iron ore transport and handling."
+      },
+      "1": {
+        "title": "Environmental control",
+        "description": "Mitigation of windblown particulate emissions through protective surface solutions for the ore."
+      }
+    },
+    "PROJECT10": {
+      "0": {
+        "title": "Port planning",
+        "description": "Conceptual structuring of a facility for ship and platform recycling at Barra do Furado Terminal."
+      },
+      "1": {
+        "title": "Sustainable recycling",
+        "description": "Integration of technical, environmental, regulatory and operational requirements for safe implementation."
+      }
+    },
+    "PROJECT11": {
+      "0": {
+        "title": "Operational efficiency",
+        "description": "Use of Lean principles to reduce waste, uncertainty and rework in cleaning and dismantling activities."
+      },
+      "1": {
+        "title": "Sustainable dismantling",
+        "description": "Support for offshore facility recycling considering economic, environmental and social criteria."
+      }
+    },
+    "PROJECT12": {
+      "0": {
+        "title": "Port infrastructure",
+        "description": "Development of berthing and passenger-terminal alternatives compatible with cruise-ship operations during COP30."
+      },
+      "1": {
+        "title": "Training and legacy",
+        "description": "Knowledge transfer to support port management and operations after the infrastructure is deployed."
+      }
+    }
+  },
+  "highlights": {
+    "PROJECT1": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT2": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT3": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT4": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT5": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT6": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT7": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT8": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT9": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT10": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT11": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    },
+    "PROJECT12": {
+      "h1": "Modules",
+      "h2": "Processes",
+      "h3": "Years",
+      "h4": "Precision"
+    }
+  },
+  "contactPage": {
+    "title": "CONTACT",
+    "text": "We are available to answer questions, discuss partnerships and present our research areas.",
+    "namePlaceholder": "Name",
+    "emailPlaceholder": "Email",
+    "subjectPlaceholder": "Subject",
+    "messagePlaceholder": "Message",
+    "sendButton": "Send Message",
+    "sending": "Sending...",
+    "successMessage": "✅ Message sent successfully! We will contact you soon.",
+    "errorMessage": "Error sending form:"
+  },
+  "contactWork": {
+    "title": "Work With Us",
+    "text": "Join our team. Fill out the form below to register your profile in our talent pool.",
+    "personal": {
+      "title": "Personal Data and Location",
+      "name": "Full name",
+      "birthDate": "Date of birth",
+      "email": "E-mail",
+      "phone": "Phone/WhatsApp",
+      "state": "State",
+      "city": "City of residence",
+      "selectState": "Select a state",
+      "selectCity": "Select a city",
+      "loadingCities": "Loading cities...",
+      "disability": "Are you a person with a disability?",
+      "disabilityDescription": "Which disability or accessibility need would you like to declare?",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "interest": {
+      "title": "Professional Area of Interest",
+      "label": "Select the roles of interest",
+      "specialty": "Specialty, field of study, or expertise",
+      "options": {
+        "researcher": "Researcher",
+        "student": "Scholarship student",
+        "professor": "Research professor",
+        "administrative": "Administrative roles",
+        "technology": "Technology",
+        "others": "Other"
+      }
+    },
+    "education": {
+      "title": "Education",
+      "help": "Add one or more academic qualifications or courses.",
+      "type": "Education type",
+      "course": "Course / qualification",
+      "institution": "Institution",
+      "status": "Status",
+      "startYear": "Start year",
+      "completionYear": "Completion or expected year",
+      "add": "Add education",
+      "remove": "Remove education",
+      "types": {
+        "highSchool": "High School",
+        "technical": "Technical course",
+        "undergraduate": "Undergraduate degree",
+        "extension": "Course / Extension",
+        "specialization": "Postgraduate / Specialization",
+        "mba": "MBA",
+        "master": "Master's degree",
+        "doctorate": "Doctorate / PhD",
+        "postdoctoral": "Postdoctoral",
+        "other": "Other"
+      },
+      "statuses": {
+        "completed": "Completed",
+        "inProgress": "In progress",
+        "paused": "Paused"
+      }
+    },
+    "experience": {
+      "title": "Professional and Academic Experience",
+      "help": "When you have experience, select the corresponding duration range.",
+      "professional": "Professional experience in your field",
+      "research": "Scientific research experience",
+      "teaching": "Teaching experience",
+      "none": "No experience",
+      "ranges": {
+        "less1": "Less than 1 year",
+        "oneTo3": "1 to 3 years",
+        "threeTo7": "3 to 7 years",
+        "more7": "More than 7 years"
+      }
+    },
+    "languages": {
+      "title": "Languages",
+      "help": "Enter the language freely and indicate proficiency for each skill.",
+      "language": "Language",
+      "reading": "Reading",
+      "listening": "Listening",
+      "speaking": "Speaking",
+      "add": "Add language",
+      "remove": "Remove language",
+      "levels": {
+        "basic": "Basic",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "fluent": "Fluent"
+      }
+    },
+    "availability": {
+      "title": "Availability and Work Arrangement",
+      "workModes": "Work availability",
+      "contracts": "Desired contract type",
+      "inPerson": "100% in-person",
+      "remote": "Remote",
+      "hybrid": "Hybrid",
+      "clt": "Full-time (CLT)",
+      "scholarship": "Scholarship",
+      "internship": "Internship"
+    },
+    "additional": {
+      "title": "Additional Information",
+      "linkedin": "LinkedIn profile link",
+      "lattes": "Lattes Curriculum link",
+      "github": "GitHub link",
+      "notes": "Other relevant information",
+      "curriculum": "Attach resume (PDF)",
+      "curriculumHelp": "PDF file within the upload limit configured by the system."
+    },
+    "lgpd": {
+      "title": "Terms and Conditions (LGPD)",
+      "text": "I acknowledge and authorize the processing of my personal data for recruitment processes, talent-pool management, profile analysis, and contact regarding suitable opportunities, in accordance with Brazilian data protection law (LGPD - Law No. 13,709/2018).",
+      "label": "I have read and agree to the processing of my data for the purposes described above."
+    },
+    "sendButton": "Submit application",
+    "sending": "Submitting...",
+    "successMessage": "Application registered successfully. Thank you for your interest.",
+    "errorMessage": "The application could not be registered."
+  },
+  "footer": {
+    "title": "Center for Sustainable Systems Studies",
+    "rights": "© 2026 CESS-UFF. All rights reserved.",
+    "followUs": "Follow us"
+  },
+  "common": {
+    "backToTop": "Back to top",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "understood": "Got it"
+  },
+  "categories": {
+    "Todos": "All",
+    "Logística e transporte": "Logistics and transport",
+    "Reciclagem de navios e Plataformas Offshore": "Recycling of ships and offshore platforms",
+    "Mitigação dos impactos da bioincrustação em estruturas marinhas": "Mitigating the impacts of biofouling on marine structures",
+    "Redução da umidade em minério de ferro": "Reducing moisture content in iron ore",
+    "Logística portuária": "Port logistics",
+    "Logística humanitária": "Humanitarian logistics"
+  },
+  "input": {
+    "clear": "Clear field",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "login": {
+    "backToHome": "Back to website",
+    "title": "Restricted Area",
+    "subtitle": "Institutional access for attendance, activities, and CESS project monitoring",
+    "accesscontrol": "Access control",
+    "accessacount": "Access your account",
+    "accesstext": "Enter your CPF and password to access your account.",
+    "loginlabel": "CPF",
+    "userplaceholder": "Enter your CPF",
+    "passwordlabel": "Password",
+    "passwordplaceholder": "Enter your password",
+    "loginbutton": "Sign in",
+    "logintext1": "Access for students, administrators, and project managers.",
+    "logintext2": "Restricted and protected environment.",
+    "errormsg": "Unable to sign in"
+  },
+  "menu": {
+    "mainAria": "Main navigation",
+    "collapse": "Collapse menu",
+    "avatarAlt": "User avatar",
+    "logout": "Log out",
+    "logoutSystem": "Log out of the system",
+    "close": "Close menu"
+  },
+  "entity": {
+    "about": "About"
+  },
+  "guide": {
+    "defaultLead": "Guidance for this area.",
+    "tips": "Tips",
+    "registrationFlow": "Registration flow"
+  },
+  "card": {
+    "helpAria": "Help about this card",
+    "thisSection": "this section",
+    "helpTitle": "Help"
+  }
+}

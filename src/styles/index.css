@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* Utilitários de layout/cores (CSS puro gerado a partir das classes originais) */
+@import "./utilities.css";
+
+:root {
+    --font-roboto: "Roboto", sans-serif;
+}
+
+body {
+    font-family: var(--font-roboto);
+}
+
+/* Dashboard - Dark Scrollbar */
+.dashboard-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #3f3f46 #09090b;
+}
+
+/* Largura da scrollbar */
+.dashboard-scroll::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+/* Fundo */
+.dashboard-scroll::-webkit-scrollbar-track {
+    background: #09090b;
+}
+
+/* Barra */
+.dashboard-scroll::-webkit-scrollbar-thumb {
+    background: #3f3f46;
+    border-radius: 10px;
+    border: 2px solid #09090b;
+}
+
+/* Hover */
+.dashboard-scroll::-webkit-scrollbar-thumb:hover {
+    background: #52525b;
+}
+
+/* Cantos */
+.dashboard-scroll::-webkit-scrollbar-corner {
+    background: #09090b;
+}
