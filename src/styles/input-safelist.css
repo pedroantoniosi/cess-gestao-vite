@@ -1,0 +1,13 @@
+/* Arquivo-FONTE (entrada do Tailwind v4), para gerar variantes sob demanda.
+   Use no lugar de editar o CSS compilado. Ajuste as listas ao que o projeto precisa. */
+@import "tailwindcss";
+
+/* Layout responsivo */
+@source inline("{sm:,md:,lg:,xl:,2xl:,}{block,inline-block,flex,inline-flex,grid,hidden}");
+@source inline("{sm:,md:,lg:,xl:,2xl:,}flex-{row,col,row-reverse,col-reverse,wrap,nowrap}");
+@source inline("{sm:,md:,lg:,xl:,2xl:,}grid-cols-{1,2,3,4,5,6,12,none}");
+@source inline("{sm:,md:,lg:,xl:,2xl:,}{items,justify}-{start,center,end}");
+@source inline("{sm:,md:,lg:,xl:,2xl:,}{gap,p,px,py,m,mx,my}-{0,1,2,3,4,5,6,8,10,12,16}");
+
+/* Estados */
+@source inline("{hover:,focus:,focus-visible:,active:,disabled:,}{opacity-50,opacity-100,underline}");

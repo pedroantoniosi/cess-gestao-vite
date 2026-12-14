@@ -30,7 +30,7 @@ export default function ContentSwitcher({
               className={`cursor-pointer rounded-lg px-4 py-3 text-left transition-colors ${
                 isActive
                   ? "bg-green-900 text-white"
-                  : "text-neutral-700 hover:bg-neutral-200"
+                  : "bg-red-500 hover:bg-neutral-200"
               }`}
             >
               {item.label}
