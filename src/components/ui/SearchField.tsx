@@ -1,6 +1,4 @@
 import { useState, type ReactNode } from "react";
-import Badge from "./Badge";
-import Container from "./Container";
 import SearchInput from "./SearchInput";
 import Select from "./Select";
 
@@ -34,7 +32,6 @@ interface SearchFieldProps {
 }
 
 export default function SearchField({
-  badge,
   children,
   search,
   placeholder = "Buscar...",
@@ -58,33 +55,29 @@ export default function SearchField({
 
   return (
     <section className={className}>
-      <Container>
-        <div className="mb-4 flex flex-col gap-2">
-          <Badge title={badge} />
+      <div className="mb-4 flex flex-col gap-2">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+          <SearchInput
+            value={currentSearch}
+            onChange={(event) => handleSearchChange(event.target.value)}
+            placeholder={placeholder}
+            aria-label={ariaLabel}
+          />
 
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
-            <SearchInput
-              value={currentSearch}
-              onChange={(event) => handleSearchChange(event.target.value)}
-              placeholder={placeholder}
-              aria-label={ariaLabel}
+          {filters.map((filter) => (
+            <Select
+              key={filter.id}
+              id={filter.id}
+              label={filter.label}
+              value={filter.value}
+              onChange={(event) => filter.onChange(event.target.value)}
+              options={filter.options}
             />
-
-            {filters.map((filter) => (
-              <Select
-                key={filter.id}
-                id={filter.id}
-                label={filter.label}
-                value={filter.value}
-                onChange={(event) => filter.onChange(event.target.value)}
-                options={filter.options}
-              />
-            ))}
-          </div>
+          ))}
         </div>
+      </div>
 
-        <div className={contentClassName}>{children}</div>
-      </Container>
+      <div className={contentClassName}>{children}</div>
     </section>
   );
 }

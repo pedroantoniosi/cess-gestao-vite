@@ -3,7 +3,7 @@ import Container from "../ui/Container";
 const partners = [
   {
     name: "CESS",
-    logo: "/assets/members/assets/logoCESS.png",
+    logo: "/assets/extra/cess-logo.png",
     url: "https://cess.uff.br/",
     width: "w-30",
   },

@@ -12,12 +12,12 @@ export default function ContentSwitcher({
   if (!items.length) return null;
 
   return (
-    <div className="grid items-center gap-8 md:grid-cols-2">
+    <div className="grid items-start gap-8 md:grid-cols-2 ">
       {/* Conteúdo */}
       <div className="min-w-0">{selectedItem?.content}</div>
 
       {/* Botões */}
-      <nav className="flex flex-col gap-2">
+      <nav className="flex flex-col gap-2 justify-self-end">
         {items.map((item) => {
           const isActive = activeItem === item.id;
 
@@ -27,10 +27,10 @@ export default function ContentSwitcher({
               type="button"
               onClick={() => setActiveItem(item.id)}
               aria-pressed={isActive}
-              className={`cursor-pointer rounded-lg px-4 py-3 text-left transition-colors ${
+              className={`cursor-pointer rounded-lg px-4 py-3 border text-left transition-colors font-semibold ${
                 isActive
-                  ? "bg-green-900 text-white"
-                  : "bg-red-500 hover:bg-neutral-200"
+                  ? " border-green-900 text-green-900 "
+                  : "bg-green-900 hover:bg-neutral-200 text-white"
               }`}
             >
               {item.label}

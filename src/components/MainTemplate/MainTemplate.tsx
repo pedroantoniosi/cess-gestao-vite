@@ -13,7 +13,7 @@ export default function MainTemplate({ children }: MainTemplateProps) {
   return (
     <>
       <Navbar />
-      <main className="flex flex-1 flex-col pt-16">{children}</main>
+      <main className="flex flex-1 flex-col pt-16 min-h-svh">{children}</main>
       <Footer />
     </>
   );
