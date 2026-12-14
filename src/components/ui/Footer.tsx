@@ -13,22 +13,50 @@ import Logo from "./Logo";
 export default function Footer() {
   return (
     <footer className="mt-auto p-4 bg-green-900 text-white">
-      <Container className="grid md:grid-cols-4 items-center gap-8">
+      <Container className="grid md:grid-cols-4 gap-8">
 
         {/* Institucional */}
         <div className="flex flex-col gap-4">
           <div className="flex items-center gap-4">
-            <Logo className="w-20 h-20" />
+            <Logo className="w-12 h-12 shrink-0 object-contain" />
 
-            <h2 className="text-xl max-w-80 font-bold">
+            <h2 className="text-base font-semibold leading-snug font-bold">
               Centro de Estudos para Sistemas Sustentáveis
             </h2>
+          </div>
+
+          <div className="flex items-center gap-4 pt-1">
+            <div className="w-12 flex items-center justify-center shrink-0">
+              <img
+                src="public/assets/members/assets/logoUFF.png"
+                alt="Logo UFF"
+                className="w-12 h-auto object-contain"
+              />
+            </div>
+
+            <span className="text-base font-semibold leading-snug font-bold">
+              Universidade Federal Fluminense
+            </span>
+          </div>
+
+          <div className="flex items-center gap-4 pt-1">
+            <div className="w-12 flex items-center justify-center shrink-0">
+              <img
+                src="public/assets/members/assets/logoEscola.png"
+                alt="Logo Escola de Engenharia"
+                className="w-12 h-12 object-contain rounded bg-white/95 p-1"
+              />
+            </div>
+
+            <span className="text-base font-semibold leading-snug font-bold">
+              Escola de Engenharia Industrial Metalúrgica de Volta Redonda
+            </span>
           </div>
 
           <div>
             <p>© 2026 CESS/UFF. Todos os direitos reservados.</p>
           </div>
-        </div>
+        </div>       
 
         {/* Links Úteis */}
         <div className="flex flex-col">
