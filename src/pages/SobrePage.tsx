@@ -30,8 +30,7 @@ export default function SobrePage() {
   return (
     <MainTemplate>
       <section>
-        <img src="/public/assets/sobre/banner.png" alt="" />
-
+        <img src="/assets/sobre/banner.png" alt="" />
         <Container className="flex flex-col gap-24 p-4 overflow-hidden">
           <ContentSwitcher items={sections} defaultActive="about" />
         </Container>
